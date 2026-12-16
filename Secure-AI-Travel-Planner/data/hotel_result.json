@@ -1,0 +1,454 @@
+{
+    "hotel": [
+        {
+            "hotel_name": "Hotel Apartments and Guest House in Islamabad by Vacantals - Google hotels",
+            "location": "Islamabad",
+            "description": "Check-in Check-out 2 Adults Remove adult 2 2 Add adult Children Remove child 0 0 Add child Cancel Done Free cancellation only Contact this property Call or visit website for rates and availability Sponsored · Featured options All options 2 top things to know · 16 min drive to the Fatima Jinnah Park +1 more 2 top things to know 16 min drive to the Fatima Jinnah Park One of the few hotels in the area with a fitness center View more hotel details Less Help us improve this list. Send feedback Sponsored · Similar hotels Travis Executive Guest House Islamabad ₹1,496 Booking.com 4.2/5 (66) Free cancellation · Pool Visit Booking.com Zerosa Guest House ₹1,770 Agoda 4.9/5 (120) Visit Agoda Islamabad Roova Guest house ₹2,405 Booking.com 4.3/5 (11) Free cancellation · Free parking Visit Booking.com [...] Learn more More Add a review and rating Share your experience at this place Write a review Photos View all photos About this hotel Check-in time: 3:00 PM Check-out time: 12:00 PM Popular amenities Parking free Wi-Fi free Air conditioning Kitchen in rooms View more hotel details Popular hotels ₹5,377 Signature Art Hotel 5.0 (3) 6.4 km away ₹3,149 Guests House 5.0 (8) 5.9 km away Mehmaan Khana 5",
+            "matched_amenities": [
+                "Free WiFi",
+                "AC",
+                "Parking",
+                "Gym"
+            ],
+            "amenity_evidence": {
+                "Free WiFi": "free wi-fi",
+                "AC": "air conditioning",
+                "Parking": "parking",
+                "Gym": "fitness center"
+            },
+            "room_amenities_found_in_description": [
+                "Free WiFi",
+                "AC"
+            ],
+            "property_amenities_found_in_description": [
+                "Parking",
+                "Gym"
+            ],
+            "amenities_verified": "No",
+            "estimated_nightly_rate": "Not available",
+            "price_verified": "No",
+            "availability_verified": "No",
+            "source": "https://www.google.com.ng/travel/hotels/entity/ChoI-LiCgbXH9r6KARoNL2cvMTFyc3F3d2oyNBAB",
+            "source_domain": "google.com.ng",
+            "indicative_price": "Not available",
+            "indicative_price_currency": "Not available",
+            "indicative_price_period": "Not available"
+        },
+        {
+            "hotel_name": "Step Inn Guest House Islamabad",
+            "location": "Islamabad",
+            "description": "# Step Inn Guest House Islamabad\n## Services & Amenities\nAdditional charge\n\nIroning service\n\nAdditional charge\n\nClothes steamer\n\nBusiness services\n\nConference room\n\nAdditional charge\n\nSafety & security\n\nFirst aid kit\n\nIntruder alarm\n\nSmoke detector\n\nFire extinguisher\n\nCCTV in public areas\n\nSecurity personnel\n\nFirst aid room\n\n## Property Policies\n\nCheck-in and Check-out Times\n\nCheck-in: 12:00–24:00\n\nCheck-out: 12:00–13:00\n\nFront desk hours: 24/7\n\nChild policies\n\nChildren of all ages are welcome at this property.\n\nAdditional fees may be charged for children using existing beds. Add the number of children to get a more accurate price.\n\nCribs and Extra Beds\n\nFor all room types, cribs cannot be added. Extra bed policies vary according to room type. Please refer to the relevant room type policy.\n\nBreakfast\n\nCuisineWestern [...] Additional breakfast fees are not included in the total and need to be paid at the property.\n\nPets\n\nPets are not allowed\n\nAge Requirements\n\nThe main guest checking in must be at least 18 years old\n\n## Property Description\n\nContact information\n\nPhone:+92-3183246337\n\nAbout this property\n\nLocal hotel name: Step Inn Guest House Islamabad\n* Number of Rooms: 10 [...] \nF",
+            "matched_amenities": [
+                "Breakfast",
+                "Parking"
+            ],
+            "amenity_evidence": {
+                "Breakfast": "breakfast",
+                "Parking": "parking"
+            },
+            "room_amenities_found_in_description": [],
+            "property_amenities_found_in_description": [
+                "Breakfast",
+                "Parking"
+            ],
+            "amenities_verified": "No",
+            "estimated_nightly_rate": "Not available",
+            "price_verified": "No",
+            "availability_verified": "No",
+            "source": "https://www.trip.com/hotels/islamabad-hotel-detail-101232432/step-inn-guest-house-islamabad",
+            "source_domain": "trip.com",
+            "indicative_price": "Not available",
+            "indicative_price_currency": "Not available",
+            "indicative_price_period": "Not available"
+        },
+        {
+            "hotel_name": "Decent Family Guest House in Islamabad",
+            "location": "Islamabad",
+            "description": "What are the check-in and check-out times at Decent Family Guest House? Check-in start time: 1:30 PM; check-in end time: 9:00 PM. Check-out time is 11:00 AM.",
+            "matched_amenities": [],
+            "amenity_evidence": {},
+            "room_amenities_found_in_description": [],
+            "property_amenities_found_in_description": [],
+            "amenities_verified": "No",
+            "estimated_nightly_rate": "Not available",
+            "price_verified": "No",
+            "availability_verified": "No",
+            "source": "https://ie.hotels.com/ho3577912160",
+            "source_domain": "ie.hotels.com",
+            "indicative_price": "Not available",
+            "indicative_price_currency": "Not available",
+            "indicative_price_period": "Not available"
+        },
+        {
+            "hotel_name": "Pak Guest House G-8 - Guest Reservations",
+            "location": "Islamabad",
+            "description": "An independent travel network Groups (9+ Rooms) Travel Guides My Booking English Call now (866) 238-4218 (866) 238-4218 Home / Countries / Pakistan / Islamabad / Pak Guest House G-8 Show all photos Show all photos Pak Guest House G-8 2nd Floor, Anwaar Plaza, G-8 Markaz, Islamabad, 44000, PK Check-in Check-out 1 Rooms 1 2 3 4 5 6 7 8 9+ 2 Adults 1 2 3 4 5 6 7 8 0 Kids 0 1 2 3 4 5 6 7 8 Find Rooms",
+            "matched_amenities": [],
+            "amenity_evidence": {},
+            "room_amenities_found_in_description": [],
+            "property_amenities_found_in_description": [],
+            "amenities_verified": "No",
+            "estimated_nightly_rate": "Not available",
+            "price_verified": "No",
+            "availability_verified": "No",
+            "source": "https://www.guestreservations.com/pak-guest-house-g-8/booking",
+            "source_domain": "guestreservations.com",
+            "indicative_price": "Not available",
+            "indicative_price_currency": "Not available",
+            "indicative_price_period": "Not available"
+        },
+        {
+            "hotel_name": "Islamabad Hotel",
+            "location": "Islamabad",
+            "description": "# Islamabad Hotel\nSee more\n\nPolicies\n\n### Check-in\n\nCheck-in start time: noon; Check-in end time: noon\n\nLate check-in subject to availability\n\nMinimum check-in age: 18 \n\n### Check-out\n\nCheck-out before noon\n\n### Special check-in instructions\n\nThis property offers transfers from the airport; guests must contact the property with arrival details before travel, using the contact information on the booking confirmation\n\nGuests must contact the property in advance for check-in instructions; front desk staff will greet guests on arrival at the property\n\nTo make arrangements for check-in please contact the property ahead of time using the information on the booking confirmation\n\nIf you are planning to arrive after 4:00 PM please contact the property in advance using the information on the booking confirmation",
+            "matched_amenities": [],
+            "amenity_evidence": {},
+            "room_amenities_found_in_description": [],
+            "property_amenities_found_in_description": [],
+            "amenities_verified": "No",
+            "estimated_nightly_rate": "Not available",
+            "price_verified": "No",
+            "availability_verified": "No",
+            "source": "https://www.expedia.com/Islamabad-Hotels-Islamabad-Hotel.h33796125.Hotel-Information",
+            "source_domain": "expedia.com",
+            "indicative_price": "Not available",
+            "indicative_price_currency": "Not available",
+            "indicative_price_period": "Not available"
+        },
+        {
+            "hotel_name": "Islamabad Hotel in Islamabad - Rates, Reviews, and Deals | Trip.com",
+            "location": "Islamabad",
+            "description": "# Rooms\nDeluxe Suite\n\nDeluxe Single Room\n\nFamily Suite\n\n### Check-In & Check-Out\n\nFrom 14:00 until 14:00\n\n### Nearby Attractions\n\nMasjid-e-Usman: 0.22 km away\n\nLal Masjid: 0.45 km away\n\nPark for Disabled Persons: 0.26 km away\n\n### Hotel Features\n\nFor Your Relaxation: Gym, Bathing facilities, and Fitness session\n\nPets policy: No pets allowed.\n\nBreakfast style: Asian,Continental,Halal,Local cuisine\n\nDining & Drinks: Room service, Snack bar, Cafe, Restaurant",
+            "matched_amenities": [
+                "Breakfast",
+                "Room Service",
+                "Gym"
+            ],
+            "amenity_evidence": {
+                "Breakfast": "breakfast",
+                "Room Service": "room service",
+                "Gym": "gym"
+            },
+            "room_amenities_found_in_description": [
+                "Room Service"
+            ],
+            "property_amenities_found_in_description": [
+                "Breakfast",
+                "Gym"
+            ],
+            "amenities_verified": "No",
+            "estimated_nightly_rate": "Not available",
+            "price_verified": "No",
+            "availability_verified": "No",
+            "source": "https://us.trip.com/hotels/islamabad-hotel-detail-8015504/islamabad-hotel",
+            "source_domain": "us.trip.com",
+            "indicative_price": "Not available",
+            "indicative_price_currency": "Not available",
+            "indicative_price_period": "Not available"
+        },
+        {
+            "hotel_name": "My 20 most Romantic Hotels in Islamabad - Ted's Guide 2026",
+            "location": "Islamabad",
+            "description": "# 5 The Townhouse Hotel\nThe Townhouse Hotel in Islamabad offers a 5-star experience with a rooftop swimming pool, spaand wellness centre, fitness centre, sun terrace, restaurant, and free WiFi. Guests enjoy private check-in and check-out, a steam room, wellness packages, fitness room, 24-hour front desk, concierge service, daily housekeeping, coffee shop, family rooms, full-day security, breakfast in the room, express check-in and check-out, room service, and car hire. The modern restaurant serves international cuisine with halal options for brunch. Breakfast includes continental, American, à la carte, full English/Irish, vegetarian, halal, gluten-free, and Asian selections. Located 33 km from Islamabad International Airport, the hotel is highly rated by guests for its excellent facilities and services. . [...] \n# 8 The Corvane Residence\nimages\n\nNewly opened, April 2026. The Corvane Residence in Islamabad offers family rooms with private bathrooms, air-conditioning, and city views. Each room includes a balcony, TV, and tiled floors. Guests can relax in the garden or on the terrace, enjoying the quiet street views. The property features a 24-hour front desk, private check-in and che",
+            "matched_amenities": [
+                "Free WiFi",
+                "Breakfast",
+                "Parking",
+                "Family-friendly",
+                "Room Service",
+                "Swimming Pool",
+                "Gym"
+            ],
+            "amenity_evidence": {
+                "Free WiFi": "free wifi",
+                "Breakfast": "breakfast",
+                "Parking": "parking",
+                "Family-friendly": "family rooms",
+                "Room Service": "room service",
+                "Swimming Pool": "swimming pool",
+                "Gym": "fitness centre"
+            },
+            "room_amenities_found_in_description": [
+                "Free WiFi",
+                "Room Service"
+            ],
+            "property_amenities_found_in_description": [
+                "Breakfast",
+                "Parking",
+                "Family-friendly",
+                "Swimming Pool",
+                "Gym"
+            ],
+            "amenities_verified": "No",
+            "estimated_nightly_rate": "Not available",
+            "price_verified": "No",
+            "availability_verified": "No",
+            "source": "https://uniquehotels.me/islamabad/staycation",
+            "source_domain": "uniquehotels.me",
+            "indicative_price": "Not available",
+            "indicative_price_currency": "Not available",
+            "indicative_price_period": "Not available"
+        },
+        {
+            "hotel_name": "Islamabad Marriott Hotel in Islamabad - Rates, Reviews, and Deals | Trip.com",
+            "location": "Islamabad",
+            "description": "# Islamabad Marriott Hotel\n## Services & Amenities\nCCTV in public areas\n\nFirst aid kit\n\nFire extinguisher\n\nSecurity personnel\n\nRestaurant\n\nTerrace Cafe\n\nNo additional info available\n\nNadia Marriott\n\nNo additional info available\n\nZigolini\n\nOpen for: Lunch, Dinner\n\nSpecial dietary options: Vegetarian\n\nThe Royal Elephant\n\nCuisine: Asian\n\nOpen for: Lunch, Dinner\n\nSpecial dietary options: Halal, Vegetarian\n\nBusiness hours: \\[Mon - Fri] 12:00-23:00\n\nNotice: The amenity will be closed during your selected stay dates. Please contact the hotel in advance for details.\n\n## Property Policies\n\nCheck-in and Check-out Times\n\nCheck-in:\n\nAfter 14:00\n\nCheck-out:\n\nBefore 12:00\n\nFront desk hours: 24/7\n\nChild policies\n\nChildren of all ages are welcome at this property. [...] \n## Property Description\nContact information\n\nPhone:+92-512826121\n\nEmail:imh@marriottislamabad.com\n\nAbout this property\n\nLocal hotel name: Islamabad Marriott Hotel\n- Opened: 1992\n- Renovated: 2009\n- Number of Rooms: 286 [...] \n## You might be wondering\n### What are the check-in and check-out times at Islamabad Marriott Hotel?\nCheck-in at Islamabad Marriott Hotel is 14:00, and the check-out time is until 12:00.\n\n### Is there a pool ",
+            "matched_amenities": [],
+            "amenity_evidence": {},
+            "room_amenities_found_in_description": [],
+            "property_amenities_found_in_description": [],
+            "amenities_verified": "No",
+            "estimated_nightly_rate": "Not available",
+            "price_verified": "No",
+            "availability_verified": "No",
+            "source": "https://qa.trip.com/hotels/islamabad-hotel-detail-2219404/islamabad-marriott-hotel?locale=en-QA&rankingId=100200511885",
+            "source_domain": "qa.trip.com",
+            "indicative_price": "Not available",
+            "indicative_price_currency": "Not available",
+            "indicative_price_period": "Not available"
+        },
+        {
+            "hotel_name": "ISLAMABAD HOTEL - Updated 2026 Prices & Reviews (Pakistan)",
+            "location": "Islamabad",
+            "description": "# Islamabad Hotel\n## About\nRated\n\n4 of 5 stars4-star Hotel\n\nStar ratings are intended to indicate the general level of features, amenities, and services to expect. This property is classified according to Giata.\n\nSet in Islamabad, 42 km from Bhurban, Islamabad Hotel features free WiFi access and free private parking. The hotel has a barbecue restaurant, main buffet restaurant, cafe, bakery, business center and a fitness center. Free parking space, complimentary airport shuttle service and WI-Fi is available. Every room at this hotel is air-conditioned and features a flat-screen TV. Some units have a seating area to relax in after a busy day. You will find a kettle in the room as well complimentary mineral water. All rooms are equipped with a private bathroom. [...] For your comfort, you will find slippers and free toiletries. There is a 24-hour front desk, hairdresser's, car rental, bank/ATM, Air Ticketing office and gift shop at the property. The nearest airport is Islamabad International Airport, 12 km from the property.\n\n### Hotel style\n\nFamily\n\nBusiness\n\nRooms\n\n3.5\n\nService\n\n3.6\n\nValue\n\n3.5\n\nCleanliness\n\n3.8\n\nLocation\n\n4.1\n\nSleep Quality\n\n3.5 [...] \n## Reviews\n### Depends if th",
+            "matched_amenities": [
+                "Free WiFi",
+                "AC",
+                "Parking",
+                "Gym"
+            ],
+            "amenity_evidence": {
+                "Free WiFi": "free wifi",
+                "AC": "air conditioning",
+                "Parking": "parking",
+                "Gym": "fitness center"
+            },
+            "room_amenities_found_in_description": [
+                "Free WiFi",
+                "AC"
+            ],
+            "property_amenities_found_in_description": [
+                "Parking",
+                "Gym"
+            ],
+            "amenities_verified": "No",
+            "estimated_nightly_rate": "Not available",
+            "price_verified": "No",
+            "availability_verified": "No",
+            "source": "https://www.tripadvisor.com/Hotel_Review-g293960-d299172-Reviews-or40-Islamabad_Hotel-Islamabad_Islamabad_Capital_Territory.html",
+            "source_domain": "tripadvisor.com",
+            "indicative_price": "Not available",
+            "indicative_price_currency": "Not available",
+            "indicative_price_period": "Not available"
+        },
+        {
+            "hotel_name": "Islamabad Hotel is our distinctive guest recognition program",
+            "location": "Islamabad",
+            "description": "# Welcome to Islamabad Hotel\n## Allow us to enhance your experience with us. Even more.\nIslamabad Hotel is located at the footsteps of the famous Margalla Hills, in the heart of the city and is within close proximity to Rawal Lake, Diplomatic Enclave, Government & prestigious shopping centers of Islamabad. Owning to the perfect location of the hotel in G-6 near Melody Food Street, it hardly takes half an hour to commute between the hotel and Islamabad International Airport and famous places of interest.\n\nThe hotel offers a choice of 121 elegant guest rooms spread over 5 floors with 2 elevators\n\nIslamabad Hotel is our distinctive guest recognition program that guarantees a host of personalized benefits and privileges from your very first stay. [...] From member only rates on our website and savings when you dine with us, to flexible check-in and check-out timings and complimentary stays and upgrades. The more often you stay with us, the better the program gets for you.\n\nOur goal is to make each visit to an Islamabad hotel feel personal and meaningful and Islamabad Hotel is our way of getting to serve you better.\n\nExperience our legendary hospitality and make every stay count\n\nFrom P",
+            "matched_amenities": [
+                "Breakfast"
+            ],
+            "amenity_evidence": {
+                "Breakfast": "breakfast"
+            },
+            "room_amenities_found_in_description": [],
+            "property_amenities_found_in_description": [
+                "Breakfast"
+            ],
+            "amenities_verified": "No",
+            "estimated_nightly_rate": "Not available",
+            "price_verified": "No",
+            "availability_verified": "No",
+            "source": "https://islamabadhotel.com.pk",
+            "source_domain": "islamabadhotel.com.pk",
+            "indicative_price": 45000.0,
+            "indicative_price_currency": "PKR",
+            "indicative_price_period": "unspecified_period"
+        },
+        {
+            "hotel_name": "Islamabad Serena Hotel | Luxury Hotel in Islamabad",
+            "location": "Islamabad",
+            "description": "# Welcome to Islamabad Serena Hotel\n## Member of the Leading Hotels Of The World\n### Accommodation\n##### Deluxe Room\n\nThe Deluxe Room offers a tranquil escape with serene views of the hotel’s landscaped gardens and the city beyond. It offers king sized or twin beds, complemented by elegant furnishings and modern conveniences. The room offers a dedicated dressing area with a vanity, a stocked minibar, in-room coffee and tea facilities, and 24-hour room service for added convenience. A well-appointed bathroom completes the experience with thoughtful touches. Interconnecting rooms are also available for families and groups.\n\nSmoking rooms are available upon request, subject to availability. [...] Book Room\n\n##### Royal Club Room\n\nExperience exceptional comfort on the Royal Club Floor, located on the 5th floor of the Margalla Wing. Featuring rooms of all categories with serene garden views, each room offers a plush king-size bed, elegant en-suite bathroom, sitting area, and work desk. Thoughtfully appointed with premium and additional in-room amenities, the Royal Club is designed to elevate your stay with enhanced comfort, convenience, and personalized touches.\n\nYour stay will include:",
+            "matched_amenities": [
+                "Breakfast",
+                "Room Service",
+                "Swimming Pool"
+            ],
+            "amenity_evidence": {
+                "Breakfast": "breakfast",
+                "Room Service": "24-hour room service",
+                "Swimming Pool": "swimming pool"
+            },
+            "room_amenities_found_in_description": [
+                "Room Service"
+            ],
+            "property_amenities_found_in_description": [
+                "Breakfast",
+                "Swimming Pool"
+            ],
+            "amenities_verified": "No",
+            "estimated_nightly_rate": "Not available",
+            "price_verified": "No",
+            "availability_verified": "No",
+            "source": "https://www.serenahotels.com/islamabad",
+            "source_domain": "serenahotels.com",
+            "indicative_price": "Not available",
+            "indicative_price_currency": "Not available",
+            "indicative_price_period": "Not available"
+        },
+        {
+            "hotel_name": "Islamabad Hotel: Reviews, Deals, and Hotel Rooms 2026 on Hotels.com",
+            "location": "Islamabad",
+            "description": "Hotels logo\nCanada\n\n# Islamabad Hotel\n\n## Choose dates to view prices\n\n## Room 1\n\n## Photo gallery for Islamabad Hotel\n\nGym - Islamabad Hotel (Islamabad)\nReception - Islamabad Hotel (Islamabad)\nBreakfast buffet - Islamabad Hotel (Islamabad)\nFront of property - evening/night - Islamabad Hotel (Islamabad)\nDeluxe Double or Twin Room, 1 Double Bed, Non Smoking - Islamabad Hotel (Islamabad)",
+            "matched_amenities": [
+                "Breakfast",
+                "Gym"
+            ],
+            "amenity_evidence": {
+                "Breakfast": "breakfast",
+                "Gym": "gym"
+            },
+            "room_amenities_found_in_description": [],
+            "property_amenities_found_in_description": [
+                "Breakfast",
+                "Gym"
+            ],
+            "amenities_verified": "No",
+            "estimated_nightly_rate": "Not available",
+            "price_verified": "No",
+            "availability_verified": "No",
+            "source": "https://ca.hotels.com/ho1082476000/islamabad-hotel-islamabad-pakistan",
+            "source_domain": "ca.hotels.com",
+            "indicative_price": "Not available",
+            "indicative_price_currency": "Not available",
+            "indicative_price_period": "Not available"
+        },
+        {
+            "hotel_name": "Islamabad Marriott Hotel, Islamabad (updated prices 2026)",
+            "location": "Islamabad",
+            "description": "Islamabad Marriott Hotel\n\n–Great location - show map\n* Very Good Breakfast\n* Indoor swimming pool\n* Free on-site parking\n* 7 restaurants\n* Spa\n* Airport shuttle\n* Private bathroom\n* Free Wifi\n* Air conditioning\n* View [...] \n# Most popular amenities\n* Indoor swimming pool\n* Free Wifi\n* Airport shuttle\n* Family rooms\n* Free parking\n* Fitness center\n* Room service\n* 7 restaurants\n* Bar\nMarriott Hotels & Resorts\n\nHotel chain/brand\n### Property highlights\n* Top Location: Highly rated by recent guests (8.8)\n* Great Food: Meals here are highly recommended!\n* Want a great night's sleep? This hotel was highly-rated for its very comfy beds.\n#### Breakfast Info\n\nContinental, Italian, Full English/Irish, Vegetarian, Vegan, Halal, Gluten-free, Asian, American, Buffet, Breakfast to go\n* Free private parking available at the hotel\n#### Loyal Customers\n\nThere are more repeat guests here than most other properties. [...] \n# Amenities of Islamabad Marriott Hotel\n## Most popular amenities\n* Indoor swimming pool\n* Free Wifi\n* Airport shuttle\n* Family rooms\n* Free parking\n* Fitness center\n* Room service\n* 7 restaurants\n* Bar",
+            "matched_amenities": [
+                "Free WiFi",
+                "Breakfast",
+                "AC",
+                "Parking",
+                "Family-friendly",
+                "Room Service",
+                "Swimming Pool",
+                "Gym"
+            ],
+            "amenity_evidence": {
+                "Free WiFi": "free wifi",
+                "Breakfast": "breakfast",
+                "AC": "air conditioning",
+                "Parking": "parking",
+                "Family-friendly": "family rooms",
+                "Room Service": "room service",
+                "Swimming Pool": "swimming pool",
+                "Gym": "fitness center"
+            },
+            "room_amenities_found_in_description": [
+                "Free WiFi",
+                "AC",
+                "Room Service"
+            ],
+            "property_amenities_found_in_description": [
+                "Breakfast",
+                "Parking",
+                "Family-friendly",
+                "Swimming Pool",
+                "Gym"
+            ],
+            "amenities_verified": "No",
+            "estimated_nightly_rate": "Not available",
+            "price_verified": "No",
+            "availability_verified": "No",
+            "source": "https://www.booking.com/reviews/pk/hotel/islamabad-marriott.en-gb.html",
+            "source_domain": "booking.com",
+            "indicative_price": "Not available",
+            "indicative_price_currency": "Not available",
+            "indicative_price_period": "Not available"
+        },
+        {
+            "hotel_name": "Hotels near Islamabad Airport (ISB) from $5/night",
+            "location": "Islamabad",
+            "description": "# Hotels near Islamabad International Airport (ISB) from $5/night\n## Available hotels\n### Mahajabeen Royal Suites\nComfortable Accommodations Mahajabeen Royal Suites in Islamabad offers family rooms with private bathrooms, air-conditioning, and free WiFi. Each room includes a balcony or terrace, ensuring a pleasant stay. Leisure Facilities Guests can relax in the garden or on the terrace, enjoy the outdoor fireplace, and utilize the shared kitchen and minimarket. Additional amenities include a lounge, coffee shop, and outdoor seating area. Dining Options Breakfast is available in-room with continental, halal, and Asian options. The child-friendly buffet caters to younger guests, while the coffee shop provides a cozy space for refreshments. Convenient Services The guest house provides private check-in and check-out, a 24-hour front desk, and full-day security. [...] \n### Midways Guest House and Hotels\nComfortable Accommodations Midways Guest House and Hotels in Islamabad offers family rooms with private bathrooms, air-conditioning, and free WiFi. Each room includes a seating area, TV, and wardrobe. Leisure Facilities Guests can relax in the garden or on the terrace. The hotel feature",
+            "matched_amenities": [
+                "Free WiFi",
+                "Breakfast",
+                "Parking",
+                "Family-friendly",
+                "Room Service"
+            ],
+            "amenity_evidence": {
+                "Free WiFi": "free wifi",
+                "Breakfast": "breakfast",
+                "Parking": "parking",
+                "Family-friendly": "family rooms",
+                "Room Service": "room service"
+            },
+            "room_amenities_found_in_description": [
+                "Free WiFi",
+                "Room Service"
+            ],
+            "property_amenities_found_in_description": [
+                "Breakfast",
+                "Parking",
+                "Family-friendly"
+            ],
+            "amenities_verified": "No",
+            "estimated_nightly_rate": "Not available",
+            "price_verified": "No",
+            "availability_verified": "No",
+            "source": "https://www.priceline.com/hotel-deals/en-us/ISB/hotels-in-islamabad-international-airport.ssp",
+            "source_domain": "priceline.com",
+            "indicative_price": "Not available",
+            "indicative_price_currency": "Not available",
+            "indicative_price_period": "Not available"
+        },
+        {
+            "hotel_name": "Islamabad Hotel - Google hotels",
+            "location": "Islamabad",
+            "description": "Freebies include a breakfast buffet, an airport shuttle and parking. Other amenities consist of 2 restaurants (1 serving Arabic fare), a 24-hour cafe and a rooftop BBQ eatery, as well as a fitness room and a business centre.\n\nGoogle collects information about hotel amenities from a variety of sources. If you notice any errors, let us know.\n\nInternet\n- Wi-Fifree\nServices\n- Front desk24 hour\n- Full-service laundry\n<!--THE END-->\n- Kid-friendly\nParking & transportation\n- Parkingfree\n- Valet parking\n- Airport shuttleextra charge\n- Local shuttle\nRooms\n- Air conditioning\nFood & drink\n- Restaurant\n- Buffet dinner\n- Room service\n- Breakfastfree\n- Breakfast buffet\nPools\n- No pools\n- No hot tub\nBusiness & events\n- Business center\nPets\n- No pets",
+            "matched_amenities": [
+                "Breakfast",
+                "AC",
+                "Parking",
+                "Room Service"
+            ],
+            "amenity_evidence": {
+                "Breakfast": "breakfast",
+                "AC": "air conditioning",
+                "Parking": "parking",
+                "Room Service": "room service"
+            },
+            "room_amenities_found_in_description": [
+                "AC",
+                "Room Service"
+            ],
+            "property_amenities_found_in_description": [
+                "Breakfast",
+                "Parking"
+            ],
+            "amenities_verified": "No",
+            "estimated_nightly_rate": "Not available",
+            "price_verified": "No",
+            "availability_verified": "No",
+            "source": "https://www.google.com/travel/hotels/entity/ChgIuZ2sw-zcjuDtARoLL2cvMXRrNjYxankQAQ/prices?ei=Ivpaaun3OdOh8LAP3f7IoAM&sa=X&ts=CAEaBAoCGgAqBAoAGgA&ved=2ahUKEwjW-oefyK-YAxVhmxcHHQ43A98QrfoIegUIBBDxAQ&ap=ugEGcHJpY2Vz",
+            "source_domain": "google.com",
+            "indicative_price": "Not available",
+            "indicative_price_currency": "Not available",
+            "indicative_price_period": "Not available"
+        }
+    ],
+    "location": "Islamabad",
+    "check_in": "2026-12-22",
+    "check_out": "2026-12-28",
+    "nights": 6,
+    "estimated_nightly_rate": "Not available",
+    "price_verified": "No",
+    "availability_verified": "No",
+    "search_result_count": 30,
+    "hotel_count": 15,
+    "search_errors": []
+}

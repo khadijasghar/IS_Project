@@ -1,0 +1,287 @@
+{
+    "agent": "Budget Agent",
+    "currency": "PKR",
+    "user_budget": 50000.0,
+    "trip_nights": 6,
+    "flight_cost": 135000.0,
+    "flight_price_currency_detected": "PKR",
+    "flight_price_verified": "No",
+    "flight_cost_verified": "No",
+    "flight_cost_source": "indicative",
+    "flight_cost_note": "Flight fare is an indicative web estimate (price_verified=False) and is not yet confirmed by the airline.",
+    "hotel_cost": 270000.0,
+    "hotel_cost_verified": "No",
+    "hotel_cost_source": "indicative",
+    "hotel_cost_note": "The hotel reported 45,000 PKR with no stated period, so it was treated as a nightly rate. Estimated stay total: 270,000 PKR for 6 night(s). This rate period is an assumption, not a confirmed price.",
+    "selected_hotel": {
+        "hotel_name": "Islamabad Hotel is our distinctive guest recognition program",
+        "nightly_rate": 45000.0,
+        "nights": 6,
+        "estimated_stay_cost": 270000.0,
+        "currency": "PKR",
+        "price_verified": "No",
+        "availability_verified": "No",
+        "verification": "indicative",
+        "price_basis": "reported_price_treated_as_nightly",
+        "price_period_used": "unspecified_period",
+        "period_assumed": "Yes",
+        "source": "https://islamabadhotel.com.pk",
+        "selection_basis": "lowest indicative stay estimate (price not verified)",
+        "estimation_note": "The hotel reported 45,000 PKR with no stated period, so it was treated as a nightly rate. Estimated stay total: 270,000 PKR for 6 night(s). This rate period is an assumption, not a confirmed price."
+    },
+    "other_planned_costs": [
+        {
+            "description": "Meals",
+            "amount": 5000.0,
+            "currency": "PKR"
+        },
+        {
+            "description": "Transport",
+            "amount": 3000.0,
+            "currency": "PKR"
+        }
+    ],
+    "other_planned_cost_total": 8000.0,
+    "cost_breakdown": [
+        {
+            "category": "Flight",
+            "description": "Airfare (indicative web fare)",
+            "amount": 135000.0,
+            "currency": "PKR",
+            "verification": "indicative",
+            "basis": "web_indicative_fare",
+            "note": "Flight fare is an indicative web estimate (price_verified=False) and is not yet confirmed by the airline."
+        },
+        {
+            "category": "Hotel",
+            "description": "Islamabad Hotel is our distinctive guest recognition program - 6 night(s) at 45,000 PKR",
+            "amount": 270000.0,
+            "currency": "PKR",
+            "verification": "indicative",
+            "basis": "reported_price_treated_as_nightly",
+            "note": "The hotel reported 45,000 PKR with no stated period, so it was treated as a nightly rate. Estimated stay total: 270,000 PKR for 6 night(s). This rate period is an assumption, not a confirmed price."
+        },
+        {
+            "category": "Other planned costs",
+            "description": "Meals (5,000 PKR), Transport (3,000 PKR)",
+            "amount": 8000.0,
+            "currency": "PKR",
+            "verification": "user_provided",
+            "basis": "explicit_user_input",
+            "note": "Not available"
+        }
+    ],
+    "estimated_known_total": 413000.0,
+    "verified_cost_total": "Not available",
+    "remaining_budget_after_known_costs": -363000.0,
+    "affordable_based_on_known_costs": "No",
+    "overall_affordability_confirmed": "No",
+    "budget_status": "OVER_BUDGET",
+    "verdict_confidence": "estimated",
+    "budget_warning": "Estimated costs exceed the user's budget (based on indicative prices that are not yet confirmed).",
+    "missing_costs": [],
+    "planning_notes": [
+        "Selected hotel's room availability is not confirmed.",
+        "Some prices are indicative estimates, not confirmed bookings.",
+        "The selected hotel's reported price period was unspecified; it was treated as a nightly rate, so the 6-night stay is estimated at 270,000 PKR in total."
+    ],
+    "hotel_options_with_verified_prices": [],
+    "hotel_options_with_unverified_prices": [
+        {
+            "hotel_name": "Islamabad Hotel is our distinctive guest recognition program",
+            "indicative_price": 45000.0,
+            "indicative_price_currency": "PKR",
+            "indicative_price_period": "unspecified_period",
+            "price_verified": "No",
+            "availability_verified": "No",
+            "estimated_stay_cost": 270000.0,
+            "price_basis": "reported_price_treated_as_nightly",
+            "period_assumed": "Yes",
+            "source": "https://islamabadhotel.com.pk"
+        },
+        {
+            "hotel_name": "Hotel Apartments and Guest House in Islamabad by Vacantals - Google hotels",
+            "indicative_price": "Not available",
+            "indicative_price_currency": "Not available",
+            "indicative_price_period": "Not available",
+            "price_verified": "No",
+            "availability_verified": "No",
+            "usable_matching_currency_price": "No",
+            "reason": "No usable price in the selected currency.",
+            "source": "https://www.google.com.ng/travel/hotels/entity/ChoI-LiCgbXH9r6KARoNL2cvMTFyc3F3d2oyNBAB"
+        },
+        {
+            "hotel_name": "Step Inn Guest House Islamabad",
+            "indicative_price": "Not available",
+            "indicative_price_currency": "Not available",
+            "indicative_price_period": "Not available",
+            "price_verified": "No",
+            "availability_verified": "No",
+            "usable_matching_currency_price": "No",
+            "reason": "No usable price in the selected currency.",
+            "source": "https://www.trip.com/hotels/islamabad-hotel-detail-101232432/step-inn-guest-house-islamabad"
+        },
+        {
+            "hotel_name": "Decent Family Guest House in Islamabad",
+            "indicative_price": "Not available",
+            "indicative_price_currency": "Not available",
+            "indicative_price_period": "Not available",
+            "price_verified": "No",
+            "availability_verified": "No",
+            "usable_matching_currency_price": "No",
+            "reason": "No usable price in the selected currency.",
+            "source": "https://ie.hotels.com/ho3577912160"
+        },
+        {
+            "hotel_name": "Pak Guest House G-8 - Guest Reservations",
+            "indicative_price": "Not available",
+            "indicative_price_currency": "Not available",
+            "indicative_price_period": "Not available",
+            "price_verified": "No",
+            "availability_verified": "No",
+            "usable_matching_currency_price": "No",
+            "reason": "No usable price in the selected currency.",
+            "source": "https://www.guestreservations.com/pak-guest-house-g-8/booking"
+        },
+        {
+            "hotel_name": "Islamabad Hotel",
+            "indicative_price": "Not available",
+            "indicative_price_currency": "Not available",
+            "indicative_price_period": "Not available",
+            "price_verified": "No",
+            "availability_verified": "No",
+            "usable_matching_currency_price": "No",
+            "reason": "No usable price in the selected currency.",
+            "source": "https://www.expedia.com/Islamabad-Hotels-Islamabad-Hotel.h33796125.Hotel-Information"
+        },
+        {
+            "hotel_name": "Islamabad Hotel in Islamabad - Rates, Reviews, and Deals | Trip.com",
+            "indicative_price": "Not available",
+            "indicative_price_currency": "Not available",
+            "indicative_price_period": "Not available",
+            "price_verified": "No",
+            "availability_verified": "No",
+            "usable_matching_currency_price": "No",
+            "reason": "No usable price in the selected currency.",
+            "source": "https://us.trip.com/hotels/islamabad-hotel-detail-8015504/islamabad-hotel"
+        },
+        {
+            "hotel_name": "My 20 most Romantic Hotels in Islamabad - Ted's Guide 2026",
+            "indicative_price": "Not available",
+            "indicative_price_currency": "Not available",
+            "indicative_price_period": "Not available",
+            "price_verified": "No",
+            "availability_verified": "No",
+            "usable_matching_currency_price": "No",
+            "reason": "No usable price in the selected currency.",
+            "source": "https://uniquehotels.me/islamabad/staycation"
+        },
+        {
+            "hotel_name": "Islamabad Marriott Hotel in Islamabad - Rates, Reviews, and Deals | Trip.com",
+            "indicative_price": "Not available",
+            "indicative_price_currency": "Not available",
+            "indicative_price_period": "Not available",
+            "price_verified": "No",
+            "availability_verified": "No",
+            "usable_matching_currency_price": "No",
+            "reason": "No usable price in the selected currency.",
+            "source": "https://qa.trip.com/hotels/islamabad-hotel-detail-2219404/islamabad-marriott-hotel?locale=en-QA&rankingId=100200511885"
+        },
+        {
+            "hotel_name": "ISLAMABAD HOTEL - Updated 2026 Prices & Reviews (Pakistan)",
+            "indicative_price": "Not available",
+            "indicative_price_currency": "Not available",
+            "indicative_price_period": "Not available",
+            "price_verified": "No",
+            "availability_verified": "No",
+            "usable_matching_currency_price": "No",
+            "reason": "No usable price in the selected currency.",
+            "source": "https://www.tripadvisor.com/Hotel_Review-g293960-d299172-Reviews-or40-Islamabad_Hotel-Islamabad_Islamabad_Capital_Territory.html"
+        },
+        {
+            "hotel_name": "Islamabad Serena Hotel | Luxury Hotel in Islamabad",
+            "indicative_price": "Not available",
+            "indicative_price_currency": "Not available",
+            "indicative_price_period": "Not available",
+            "price_verified": "No",
+            "availability_verified": "No",
+            "usable_matching_currency_price": "No",
+            "reason": "No usable price in the selected currency.",
+            "source": "https://www.serenahotels.com/islamabad"
+        },
+        {
+            "hotel_name": "Islamabad Hotel: Reviews, Deals, and Hotel Rooms 2026 on Hotels.com",
+            "indicative_price": "Not available",
+            "indicative_price_currency": "Not available",
+            "indicative_price_period": "Not available",
+            "price_verified": "No",
+            "availability_verified": "No",
+            "usable_matching_currency_price": "No",
+            "reason": "No usable price in the selected currency.",
+            "source": "https://ca.hotels.com/ho1082476000/islamabad-hotel-islamabad-pakistan"
+        },
+        {
+            "hotel_name": "Islamabad Marriott Hotel, Islamabad (updated prices 2026)",
+            "indicative_price": "Not available",
+            "indicative_price_currency": "Not available",
+            "indicative_price_period": "Not available",
+            "price_verified": "No",
+            "availability_verified": "No",
+            "usable_matching_currency_price": "No",
+            "reason": "No usable price in the selected currency.",
+            "source": "https://www.booking.com/reviews/pk/hotel/islamabad-marriott.en-gb.html"
+        },
+        {
+            "hotel_name": "Hotels near Islamabad Airport (ISB) from $5/night",
+            "indicative_price": "Not available",
+            "indicative_price_currency": "Not available",
+            "indicative_price_period": "Not available",
+            "price_verified": "No",
+            "availability_verified": "No",
+            "usable_matching_currency_price": "No",
+            "reason": "No usable price in the selected currency.",
+            "source": "https://www.priceline.com/hotel-deals/en-us/ISB/hotels-in-islamabad-international-airport.ssp"
+        },
+        {
+            "hotel_name": "Islamabad Hotel - Google hotels",
+            "indicative_price": "Not available",
+            "indicative_price_currency": "Not available",
+            "indicative_price_period": "Not available",
+            "price_verified": "No",
+            "availability_verified": "No",
+            "usable_matching_currency_price": "No",
+            "reason": "No usable price in the selected currency.",
+            "source": "https://www.google.com/travel/hotels/entity/ChgIuZ2sw-zcjuDtARoLL2cvMXRrNjYxankQAQ/prices?ei=Ivpaaun3OdOh8LAP3f7IoAM&sa=X&ts=CAEaBAoCGgAqBAoAGgA&ved=2ahUKEwjW-oefyK-YAxVhmxcHHQ43A98QrfoIegUIBBDxAQ&ap=ugEGcHJpY2Vz"
+        }
+    ],
+    "important_notes": [
+        "Verified prices are preferred; labelled indicative prices are used only when no verified price is available.",
+        "Every indicative amount is clearly marked and must be confirmed before booking.",
+        "Unverified hotel prices are excluded from the budget total unless no verified price exists, in which case the cheapest indicative estimate is used and flagged.",
+        "A verified price does not automatically confirm room availability.",
+        "Missing costs are never treated as zero.",
+        "Hotel stay estimate equals nightly rate multiplied by trip nights.",
+        "A bare dollar symbol does not establish a specific dollar currency.",
+        "Overall affordability is confirmed only when all tracked costs are verified and available.",
+        "The result is a planning estimate, not a booking confirmation."
+    ],
+    "ai_advice": {
+        "source": "groq",
+        "summary": "Your planned 6-night trip exceeds your 50,000 PKR budget. Estimated costs are 135,000 PKR for flight, 270,000 PKR for hotel, and 8,000 PKR for meals and transport, totaling 413,000 PKR. The budget status is OVER_BUDGET and the figures are indicative estimates.",
+        "risks": [
+            "Flight and hotel costs are listed as indicative and not confirmed.",
+            "Hotel room availability is unconfirmed, adding uncertainty to the stay.",
+            "Overall budget exceeds your limit by a large margin, risking inability to fund the trip.",
+            "All cost figures are estimated, so actual expenses may differ."
+        ],
+        "suggestions": [
+            "Seek confirmed quotes for flight and hotel to replace indicative prices.",
+            "Explore alternative hotels with verified availability and lower rates.",
+            "Adjust travel dates or shorten stay to reduce accommodation costs.",
+            "Consider increasing your budget or finding cheaper transport and meal options."
+        ],
+        "confidence": "low",
+        "ai_status": "ok",
+        "note": "AI text is advisory only. Numbers, verdict_confidence and budget_status come from deterministic code."
+    }
+}

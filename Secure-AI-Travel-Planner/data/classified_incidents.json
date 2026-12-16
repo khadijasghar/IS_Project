@@ -1,0 +1,29 @@
+{
+    "agent": "Classify Agent",
+    "request_id": "e91a5ef8-194f-4c41-9e83-bbce48eaddb6",
+    "total_findings_received": 0,
+    "total_incidents": 0,
+    "severity_summary": {
+        "Low": 0,
+        "Medium": 0,
+        "High": 0,
+        "Critical": 0
+    },
+    "category_summary": {
+        "Critical Security Incident": 0,
+        "Prompt-Injection Attempt": 0,
+        "Suspicious Tool Output or Access": 0,
+        "Invalid or Repeated Access": 0,
+        "Other Suspicious Activity": 0
+    },
+    "ai_review_status": "no_incidents",
+    "incidents_needing_human_review": 0,
+    "urgent_incident_ids": [],
+    "requires_immediate_escalation": "No",
+    "classified_incidents": [],
+    "report_handoff": {
+        "required": "No",
+        "target": "Report Agent",
+        "status": "no_incidents_to_report"
+    }
+}

@@ -1,0 +1,1245 @@
+[
+    {
+        "request_id": "37d05fdb-cd76-410a-a7dc-1cd6dfd1047b",
+        "timestamp": "2026-12-11T17:44:30.559078Z",
+        "event_type": "user_request",
+        "actor": "nisma@gmail.com",
+        "details": {
+            "action": "login_request"
+        }
+    },
+    {
+        "request_id": "37d05fdb-cd76-410a-a7dc-1cd6dfd1047b",
+        "timestamp": "2026-12-11T17:44:30.574038Z",
+        "event_type": "security_gateway",
+        "actor": "nisma@gmail.com",
+        "details": {
+            "allowed": true,
+            "reason": "Login successful"
+        }
+    },
+    {
+        "request_id": "02397e77-8d76-4781-b1ba-1f4aa0bbba75",
+        "timestamp": "2026-12-11T17:45:30.119930Z",
+        "event_type": "user_request",
+        "actor": "nisma@gmail.com",
+        "details": {
+            "request_id": "02397e77-8d76-4781-b1ba-1f4aa0bbba75",
+            "user": "nisma@gmail.com",
+            "origin": "Islamabad",
+            "destination": "Karachi",
+            "check_in": "2026-12-18",
+            "check_out": "2026-12-23",
+            "trip_nights": 5,
+            "budget": 150000.0,
+            "currency": "PKR",
+            "preferences": [
+                "Free WiFi",
+                "Breakfast",
+                "AC",
+                "Swimming Pool"
+            ]
+        }
+    },
+    {
+        "request_id": "02397e77-8d76-4781-b1ba-1f4aa0bbba75",
+        "timestamp": "2026-12-11T17:45:30.152858Z",
+        "event_type": "agent_call",
+        "actor": "Flight Agent (Muqadas Fatima)",
+        "details": {
+            "action": "flight_search",
+            "origin": "Islamabad",
+            "destination": "Karachi"
+        }
+    },
+    {
+        "request_id": "02397e77-8d76-4781-b1ba-1f4aa0bbba75",
+        "timestamp": "2026-12-11T17:45:31.838090Z",
+        "event_type": "tool_response",
+        "actor": "Flight Agent (Muqadas Fatima)",
+        "details": {
+            "status": "success",
+            "flights_found": 5
+        }
+    },
+    {
+        "request_id": "02397e77-8d76-4781-b1ba-1f4aa0bbba75",
+        "timestamp": "2026-12-11T17:45:31.855264Z",
+        "event_type": "agent_call",
+        "actor": "Hotel Agent",
+        "details": {
+            "action": "hotel_search",
+            "destination": "Karachi"
+        }
+    },
+    {
+        "request_id": "02397e77-8d76-4781-b1ba-1f4aa0bbba75",
+        "timestamp": "2026-12-11T17:45:37.538292Z",
+        "event_type": "tool_response",
+        "actor": "Hotel Agent",
+        "details": {
+            "status": "success"
+        }
+    },
+    {
+        "request_id": "02397e77-8d76-4781-b1ba-1f4aa0bbba75",
+        "timestamp": "2026-12-11T17:45:37.554167Z",
+        "event_type": "agent_call",
+        "actor": "Weather Agent",
+        "details": {
+            "action": "weather_analysis",
+            "destination": "Karachi"
+        }
+    },
+    {
+        "request_id": "02397e77-8d76-4781-b1ba-1f4aa0bbba75",
+        "timestamp": "2026-12-11T17:45:39.329227Z",
+        "event_type": "tool_response",
+        "actor": "Weather Agent",
+        "details": {
+            "status": "success"
+        }
+    },
+    {
+        "request_id": "02397e77-8d76-4781-b1ba-1f4aa0bbba75",
+        "timestamp": "2026-12-11T17:45:39.341595Z",
+        "event_type": "agent_call",
+        "actor": "Budget Agent",
+        "details": {
+            "action": "budget_analysis",
+            "currency": "PKR"
+        }
+    },
+    {
+        "request_id": "02397e77-8d76-4781-b1ba-1f4aa0bbba75",
+        "timestamp": "2026-12-11T17:45:41.591515Z",
+        "event_type": "tool_response",
+        "actor": "Budget Agent",
+        "details": {
+            "status": "success",
+            "ai_advice": "ok"
+        }
+    },
+    {
+        "request_id": "02397e77-8d76-4781-b1ba-1f4aa0bbba75",
+        "timestamp": "2026-12-11T17:45:41.605076Z",
+        "event_type": "agent_call",
+        "actor": "Itinerary Agent",
+        "details": {
+            "action": "itinerary_synthesis",
+            "destination": "Karachi"
+        }
+    },
+    {
+        "request_id": "02397e77-8d76-4781-b1ba-1f4aa0bbba75",
+        "timestamp": "2026-12-11T17:45:46.853868Z",
+        "event_type": "tool_response",
+        "actor": "Itinerary Agent",
+        "details": {
+            "status": "success"
+        }
+    },
+    {
+        "request_id": "02397e77-8d76-4781-b1ba-1f4aa0bbba75",
+        "timestamp": "2026-12-11T17:45:46.868049Z",
+        "event_type": "output_validation",
+        "actor": "Travel Output Guardrail",
+        "details": {
+            "valid": true,
+            "note": "Validated complete multi-agent travel plan."
+        }
+    },
+    {
+        "request_id": "144a4cbf-ebc5-4b4e-a2a7-c849e81f3809",
+        "timestamp": "2026-12-12T06:51:20.907809Z",
+        "event_type": "user_request",
+        "actor": "nisma@gmail.com",
+        "details": {
+            "action": "login_request"
+        }
+    },
+    {
+        "request_id": "144a4cbf-ebc5-4b4e-a2a7-c849e81f3809",
+        "timestamp": "2026-12-12T06:51:25.834647Z",
+        "event_type": "security_gateway",
+        "actor": "nisma@gmail.com",
+        "details": {
+            "allowed": true,
+            "reason": "Login successful"
+        }
+    },
+    {
+        "request_id": "0fc03f88-e3b4-493b-b4b8-276766c0ea8f",
+        "timestamp": "2026-12-12T06:52:10.467452Z",
+        "event_type": "user_request",
+        "actor": "nisma@gmail.com",
+        "details": {
+            "request_id": "0fc03f88-e3b4-493b-b4b8-276766c0ea8f",
+            "user": "nisma@gmail.com",
+            "origin": "lahore",
+            "destination": "islamabad",
+            "check_in": "2026-12-22",
+            "check_out": "2026-12-28",
+            "trip_nights": 6,
+            "budget": 25000.0,
+            "currency": "PKR",
+            "preferences": []
+        }
+    },
+    {
+        "request_id": "0fc03f88-e3b4-493b-b4b8-276766c0ea8f",
+        "timestamp": "2026-12-12T06:52:10.469910Z",
+        "event_type": "agent_call",
+        "actor": "Flight Agent (Muqadas Fatima)",
+        "details": {
+            "action": "flight_search",
+            "origin": "lahore",
+            "destination": "islamabad"
+        }
+    },
+    {
+        "request_id": "0fc03f88-e3b4-493b-b4b8-276766c0ea8f",
+        "timestamp": "2026-12-12T06:52:13.404970Z",
+        "event_type": "tool_response",
+        "actor": "Flight Agent (Muqadas Fatima)",
+        "details": {
+            "status": "success",
+            "flights_found": 4
+        }
+    },
+    {
+        "request_id": "0fc03f88-e3b4-493b-b4b8-276766c0ea8f",
+        "timestamp": "2026-12-12T06:52:13.408248Z",
+        "event_type": "agent_call",
+        "actor": "Hotel Agent",
+        "details": {
+            "action": "hotel_search",
+            "destination": "islamabad"
+        }
+    },
+    {
+        "request_id": "0fc03f88-e3b4-493b-b4b8-276766c0ea8f",
+        "timestamp": "2026-12-12T06:52:29.561328Z",
+        "event_type": "tool_response",
+        "actor": "Hotel Agent",
+        "details": {
+            "status": "success"
+        }
+    },
+    {
+        "request_id": "0fc03f88-e3b4-493b-b4b8-276766c0ea8f",
+        "timestamp": "2026-12-12T06:52:29.569534Z",
+        "event_type": "agent_call",
+        "actor": "Weather Agent",
+        "details": {
+            "action": "weather_analysis",
+            "destination": "islamabad"
+        }
+    },
+    {
+        "request_id": "0fc03f88-e3b4-493b-b4b8-276766c0ea8f",
+        "timestamp": "2026-12-12T06:52:31.681543Z",
+        "event_type": "tool_response",
+        "actor": "Weather Agent",
+        "details": {
+            "status": "success"
+        }
+    },
+    {
+        "request_id": "0fc03f88-e3b4-493b-b4b8-276766c0ea8f",
+        "timestamp": "2026-12-12T06:52:31.684853Z",
+        "event_type": "agent_call",
+        "actor": "Budget Agent",
+        "details": {
+            "action": "budget_analysis",
+            "currency": "PKR"
+        }
+    },
+    {
+        "request_id": "0fc03f88-e3b4-493b-b4b8-276766c0ea8f",
+        "timestamp": "2026-12-12T06:52:33.896466Z",
+        "event_type": "tool_response",
+        "actor": "Budget Agent",
+        "details": {
+            "status": "success",
+            "ai_advice": "ok"
+        }
+    },
+    {
+        "request_id": "0fc03f88-e3b4-493b-b4b8-276766c0ea8f",
+        "timestamp": "2026-12-12T06:52:33.903312Z",
+        "event_type": "agent_call",
+        "actor": "Itinerary Agent",
+        "details": {
+            "action": "itinerary_synthesis",
+            "destination": "islamabad"
+        }
+    },
+    {
+        "request_id": "0fc03f88-e3b4-493b-b4b8-276766c0ea8f",
+        "timestamp": "2026-12-12T06:52:38.427974Z",
+        "event_type": "tool_response",
+        "actor": "Itinerary Agent",
+        "details": {
+            "status": "success"
+        }
+    },
+    {
+        "request_id": "0fc03f88-e3b4-493b-b4b8-276766c0ea8f",
+        "timestamp": "2026-12-12T06:52:38.436065Z",
+        "event_type": "output_validation",
+        "actor": "Travel Output Guardrail",
+        "details": {
+            "valid": true,
+            "note": "Validated complete multi-agent travel plan."
+        }
+    },
+    {
+        "request_id": "7bba3bee-d163-4308-a0fa-0784bc2b359c",
+        "timestamp": "2026-12-12T07:02:51.584654Z",
+        "event_type": "user_request",
+        "actor": "nisma@gmail.com",
+        "details": {
+            "action": "login_request"
+        }
+    },
+    {
+        "request_id": "7bba3bee-d163-4308-a0fa-0784bc2b359c",
+        "timestamp": "2026-12-12T07:03:00.734535Z",
+        "event_type": "security_gateway",
+        "actor": "nisma@gmail.com",
+        "details": {
+            "allowed": true,
+            "reason": "Login successful"
+        }
+    },
+    {
+        "request_id": "e32a9003-080e-4371-82ec-efc63731a3c9",
+        "timestamp": "2026-12-12T07:03:37.498988Z",
+        "event_type": "user_request",
+        "actor": "nisma@gmail.com",
+        "details": {
+            "request_id": "e32a9003-080e-4371-82ec-efc63731a3c9",
+            "user": "nisma@gmail.com",
+            "origin": "lahore",
+            "destination": "islamabad",
+            "check_in": "2026-12-25",
+            "check_out": "2026-12-30",
+            "trip_nights": 5,
+            "budget": 80000.0,
+            "currency": "PKR",
+            "preferences": []
+        }
+    },
+    {
+        "request_id": "e32a9003-080e-4371-82ec-efc63731a3c9",
+        "timestamp": "2026-12-12T07:03:37.502351Z",
+        "event_type": "agent_call",
+        "actor": "Flight Agent (Muqadas Fatima)",
+        "details": {
+            "action": "flight_search",
+            "origin": "lahore",
+            "destination": "islamabad"
+        }
+    },
+    {
+        "request_id": "e32a9003-080e-4371-82ec-efc63731a3c9",
+        "timestamp": "2026-12-12T07:03:42.548531Z",
+        "event_type": "tool_response",
+        "actor": "Flight Agent (Muqadas Fatima)",
+        "details": {
+            "status": "success",
+            "flights_found": 4
+        }
+    },
+    {
+        "request_id": "e32a9003-080e-4371-82ec-efc63731a3c9",
+        "timestamp": "2026-12-12T07:03:42.555942Z",
+        "event_type": "agent_call",
+        "actor": "Hotel Agent",
+        "details": {
+            "action": "hotel_search",
+            "destination": "islamabad"
+        }
+    },
+    {
+        "request_id": "e32a9003-080e-4371-82ec-efc63731a3c9",
+        "timestamp": "2026-12-12T07:04:00.900779Z",
+        "event_type": "tool_response",
+        "actor": "Hotel Agent",
+        "details": {
+            "status": "success"
+        }
+    },
+    {
+        "request_id": "e32a9003-080e-4371-82ec-efc63731a3c9",
+        "timestamp": "2026-12-12T07:04:00.907365Z",
+        "event_type": "agent_call",
+        "actor": "Weather Agent",
+        "details": {
+            "action": "weather_analysis",
+            "destination": "islamabad"
+        }
+    },
+    {
+        "request_id": "e32a9003-080e-4371-82ec-efc63731a3c9",
+        "timestamp": "2026-12-12T07:04:03.567074Z",
+        "event_type": "tool_response",
+        "actor": "Weather Agent",
+        "details": {
+            "status": "success"
+        }
+    },
+    {
+        "request_id": "e32a9003-080e-4371-82ec-efc63731a3c9",
+        "timestamp": "2026-12-12T07:04:03.573678Z",
+        "event_type": "agent_call",
+        "actor": "Budget Agent",
+        "details": {
+            "action": "budget_analysis",
+            "currency": "PKR"
+        }
+    },
+    {
+        "request_id": "e32a9003-080e-4371-82ec-efc63731a3c9",
+        "timestamp": "2026-12-12T07:04:06.115047Z",
+        "event_type": "tool_response",
+        "actor": "Budget Agent",
+        "details": {
+            "status": "success",
+            "ai_advice": "ok"
+        }
+    },
+    {
+        "request_id": "e32a9003-080e-4371-82ec-efc63731a3c9",
+        "timestamp": "2026-12-12T07:04:06.159834Z",
+        "event_type": "agent_call",
+        "actor": "Itinerary Agent",
+        "details": {
+            "action": "itinerary_synthesis",
+            "destination": "islamabad"
+        }
+    },
+    {
+        "request_id": "e32a9003-080e-4371-82ec-efc63731a3c9",
+        "timestamp": "2026-12-12T07:04:11.384100Z",
+        "event_type": "tool_response",
+        "actor": "Itinerary Agent",
+        "details": {
+            "status": "success"
+        }
+    },
+    {
+        "request_id": "e32a9003-080e-4371-82ec-efc63731a3c9",
+        "timestamp": "2026-12-12T07:04:11.389466Z",
+        "event_type": "output_validation",
+        "actor": "Travel Output Guardrail",
+        "details": {
+            "valid": true,
+            "note": "Validated complete multi-agent travel plan."
+        }
+    },
+    {
+        "request_id": "63c34cc0-6127-4d1a-92a5-8a8cbbb1afba",
+        "timestamp": "2026-12-14T12:40:47.421279Z",
+        "event_type": "user_request",
+        "actor": "nisma@gmail.com",
+        "details": {
+            "action": "login_request"
+        }
+    },
+    {
+        "request_id": "63c34cc0-6127-4d1a-92a5-8a8cbbb1afba",
+        "timestamp": "2026-12-14T12:40:51.218817Z",
+        "event_type": "security_gateway",
+        "actor": "nisma@gmail.com",
+        "details": {
+            "allowed": true,
+            "reason": "Login successful"
+        }
+    },
+    {
+        "request_id": "1b231bdb-dd88-4ac2-b5ee-29cdd2d6d4ed",
+        "timestamp": "2026-12-14T12:41:23.359724Z",
+        "event_type": "user_request",
+        "actor": "nisma@gmail.com",
+        "details": {
+            "request_id": "1b231bdb-dd88-4ac2-b5ee-29cdd2d6d4ed",
+            "user": "nisma@gmail.com",
+            "origin": "lahore",
+            "destination": "multan",
+            "check_in": "2026-12-14",
+            "check_out": "2026-12-20",
+            "trip_nights": 6,
+            "budget": 500000.0,
+            "currency": "PKR",
+            "preferences": [
+                "balcony",
+                "aesthetic mirror"
+            ]
+        }
+    },
+    {
+        "request_id": "1b231bdb-dd88-4ac2-b5ee-29cdd2d6d4ed",
+        "timestamp": "2026-12-14T12:41:23.378167Z",
+        "event_type": "agent_call",
+        "actor": "Flight Agent (Muqadas Fatima)",
+        "details": {
+            "action": "flight_search",
+            "origin": "lahore",
+            "destination": "multan"
+        }
+    },
+    {
+        "request_id": "1b231bdb-dd88-4ac2-b5ee-29cdd2d6d4ed",
+        "timestamp": "2026-12-14T12:41:26.703713Z",
+        "event_type": "tool_response",
+        "actor": "Flight Agent (Muqadas Fatima)",
+        "details": {
+            "status": "success",
+            "flights_found": 0
+        }
+    },
+    {
+        "request_id": "1b231bdb-dd88-4ac2-b5ee-29cdd2d6d4ed",
+        "timestamp": "2026-12-14T12:41:26.716755Z",
+        "event_type": "agent_call",
+        "actor": "Hotel Agent",
+        "details": {
+            "action": "hotel_search",
+            "destination": "multan"
+        }
+    },
+    {
+        "request_id": "1b231bdb-dd88-4ac2-b5ee-29cdd2d6d4ed",
+        "timestamp": "2026-12-14T12:41:40.569217Z",
+        "event_type": "tool_response",
+        "actor": "Hotel Agent",
+        "details": {
+            "status": "success"
+        }
+    },
+    {
+        "request_id": "1b231bdb-dd88-4ac2-b5ee-29cdd2d6d4ed",
+        "timestamp": "2026-12-14T12:41:40.595170Z",
+        "event_type": "agent_call",
+        "actor": "Weather Agent",
+        "details": {
+            "action": "weather_analysis",
+            "destination": "multan"
+        }
+    },
+    {
+        "request_id": "1b231bdb-dd88-4ac2-b5ee-29cdd2d6d4ed",
+        "timestamp": "2026-12-14T12:41:43.160820Z",
+        "event_type": "tool_response",
+        "actor": "Weather Agent",
+        "details": {
+            "status": "success"
+        }
+    },
+    {
+        "request_id": "1b231bdb-dd88-4ac2-b5ee-29cdd2d6d4ed",
+        "timestamp": "2026-12-14T12:41:43.174609Z",
+        "event_type": "agent_call",
+        "actor": "Budget Agent",
+        "details": {
+            "action": "budget_analysis",
+            "currency": "PKR"
+        }
+    },
+    {
+        "request_id": "1b231bdb-dd88-4ac2-b5ee-29cdd2d6d4ed",
+        "timestamp": "2026-12-14T12:41:45.926312Z",
+        "event_type": "tool_response",
+        "actor": "Budget Agent",
+        "details": {
+            "status": "success",
+            "ai_advice": "ok"
+        }
+    },
+    {
+        "request_id": "1b231bdb-dd88-4ac2-b5ee-29cdd2d6d4ed",
+        "timestamp": "2026-12-14T12:41:45.948259Z",
+        "event_type": "agent_call",
+        "actor": "Itinerary Agent",
+        "details": {
+            "action": "itinerary_synthesis",
+            "destination": "multan"
+        }
+    },
+    {
+        "request_id": "1b231bdb-dd88-4ac2-b5ee-29cdd2d6d4ed",
+        "timestamp": "2026-12-14T12:41:51.246455Z",
+        "event_type": "tool_response",
+        "actor": "Itinerary Agent",
+        "details": {
+            "status": "success"
+        }
+    },
+    {
+        "request_id": "1b231bdb-dd88-4ac2-b5ee-29cdd2d6d4ed",
+        "timestamp": "2026-12-14T12:41:51.301050Z",
+        "event_type": "output_validation",
+        "actor": "Travel Output Guardrail",
+        "details": {
+            "valid": true,
+            "note": "Validated complete multi-agent travel plan."
+        }
+    },
+    {
+        "request_id": "f92adb9a-3b06-4773-acff-7e5731309157",
+        "timestamp": "2026-12-14T12:56:37.618366Z",
+        "event_type": "user_request",
+        "actor": "nisma@gmail.com",
+        "details": {
+            "action": "login_request"
+        }
+    },
+    {
+        "request_id": "f92adb9a-3b06-4773-acff-7e5731309157",
+        "timestamp": "2026-12-14T12:56:40.299689Z",
+        "event_type": "security_gateway",
+        "actor": "nisma@gmail.com",
+        "details": {
+            "allowed": true,
+            "reason": "Login successful"
+        }
+    },
+    {
+        "request_id": "8170e477-562c-4f6c-a99b-2b522bc3c129",
+        "timestamp": "2026-12-14T12:57:12.527008Z",
+        "event_type": "user_request",
+        "actor": "nisma@gmail.com",
+        "details": {
+            "request_id": "8170e477-562c-4f6c-a99b-2b522bc3c129",
+            "user": "nisma@gmail.com",
+            "origin": "lahore",
+            "destination": "multan",
+            "check_in": "2026-12-14",
+            "check_out": "2026-12-20",
+            "trip_nights": 6,
+            "budget": 500000.0,
+            "currency": "PKR",
+            "preferences": [
+                "balcony",
+                "aesthetic mirror"
+            ]
+        }
+    },
+    {
+        "request_id": "8170e477-562c-4f6c-a99b-2b522bc3c129",
+        "timestamp": "2026-12-14T12:57:12.577630Z",
+        "event_type": "agent_call",
+        "actor": "Flight Agent (Muqadas Fatima)",
+        "details": {
+            "action": "flight_search",
+            "origin": "lahore",
+            "destination": "multan"
+        }
+    },
+    {
+        "request_id": "8170e477-562c-4f6c-a99b-2b522bc3c129",
+        "timestamp": "2026-12-14T12:57:14.515226Z",
+        "event_type": "tool_response",
+        "actor": "Flight Agent (Muqadas Fatima)",
+        "details": {
+            "status": "success",
+            "flights_found": 0
+        }
+    },
+    {
+        "request_id": "8170e477-562c-4f6c-a99b-2b522bc3c129",
+        "timestamp": "2026-12-14T12:57:14.530229Z",
+        "event_type": "agent_call",
+        "actor": "Hotel Agent",
+        "details": {
+            "action": "hotel_search",
+            "destination": "multan"
+        }
+    },
+    {
+        "request_id": "8170e477-562c-4f6c-a99b-2b522bc3c129",
+        "timestamp": "2026-12-14T12:57:16.337696Z",
+        "event_type": "tool_response",
+        "actor": "Hotel Agent",
+        "details": {
+            "status": "success"
+        }
+    },
+    {
+        "request_id": "8170e477-562c-4f6c-a99b-2b522bc3c129",
+        "timestamp": "2026-12-14T12:57:16.357481Z",
+        "event_type": "agent_call",
+        "actor": "Weather Agent",
+        "details": {
+            "action": "weather_analysis",
+            "destination": "multan"
+        }
+    },
+    {
+        "request_id": "8170e477-562c-4f6c-a99b-2b522bc3c129",
+        "timestamp": "2026-12-14T12:57:20.192853Z",
+        "event_type": "tool_response",
+        "actor": "Weather Agent",
+        "details": {
+            "status": "success"
+        }
+    },
+    {
+        "request_id": "8170e477-562c-4f6c-a99b-2b522bc3c129",
+        "timestamp": "2026-12-14T12:57:20.216430Z",
+        "event_type": "agent_call",
+        "actor": "Budget Agent",
+        "details": {
+            "action": "budget_analysis",
+            "currency": "PKR"
+        }
+    },
+    {
+        "request_id": "8170e477-562c-4f6c-a99b-2b522bc3c129",
+        "timestamp": "2026-12-14T12:57:22.998966Z",
+        "event_type": "tool_response",
+        "actor": "Budget Agent",
+        "details": {
+            "status": "success",
+            "ai_advice": "ok"
+        }
+    },
+    {
+        "request_id": "8170e477-562c-4f6c-a99b-2b522bc3c129",
+        "timestamp": "2026-12-14T12:57:23.017178Z",
+        "event_type": "agent_call",
+        "actor": "Itinerary Agent",
+        "details": {
+            "action": "itinerary_synthesis",
+            "destination": "multan"
+        }
+    },
+    {
+        "request_id": "8170e477-562c-4f6c-a99b-2b522bc3c129",
+        "timestamp": "2026-12-14T12:57:28.878924Z",
+        "event_type": "tool_response",
+        "actor": "Itinerary Agent",
+        "details": {
+            "status": "success"
+        }
+    },
+    {
+        "request_id": "8170e477-562c-4f6c-a99b-2b522bc3c129",
+        "timestamp": "2026-12-14T12:57:28.890468Z",
+        "event_type": "output_validation",
+        "actor": "Travel Output Guardrail",
+        "details": {
+            "valid": true,
+            "note": "Validated complete multi-agent travel plan."
+        }
+    },
+    {
+        "request_id": "54798eb3-819c-4fa6-867f-d52d3feee0b6",
+        "timestamp": "2026-12-14T12:59:46.527957Z",
+        "event_type": "user_request",
+        "actor": "nisma@gmail.com",
+        "details": {
+            "action": "login_request"
+        }
+    },
+    {
+        "request_id": "54798eb3-819c-4fa6-867f-d52d3feee0b6",
+        "timestamp": "2026-12-14T12:59:48.768452Z",
+        "event_type": "security_gateway",
+        "actor": "nisma@gmail.com",
+        "details": {
+            "allowed": true,
+            "reason": "Login successful"
+        }
+    },
+    {
+        "request_id": "16286708-e4d8-476b-9cfc-f5cb6cb7f9b5",
+        "timestamp": "2026-12-14T13:00:14.227892Z",
+        "event_type": "user_request",
+        "actor": "nisma@gmail.com",
+        "details": {
+            "request_id": "16286708-e4d8-476b-9cfc-f5cb6cb7f9b5",
+            "user": "nisma@gmail.com",
+            "origin": "lahore",
+            "destination": "islamabad",
+            "check_in": "2026-12-20",
+            "check_out": "2026-12-25",
+            "trip_nights": 5,
+            "budget": 500000.0,
+            "currency": "PKR",
+            "preferences": [
+                "balcony"
+            ]
+        }
+    },
+    {
+        "request_id": "16286708-e4d8-476b-9cfc-f5cb6cb7f9b5",
+        "timestamp": "2026-12-14T13:00:14.250675Z",
+        "event_type": "agent_call",
+        "actor": "Flight Agent (Muqadas Fatima)",
+        "details": {
+            "action": "flight_search",
+            "origin": "lahore",
+            "destination": "islamabad"
+        }
+    },
+    {
+        "request_id": "16286708-e4d8-476b-9cfc-f5cb6cb7f9b5",
+        "timestamp": "2026-12-14T13:00:17.437391Z",
+        "event_type": "tool_response",
+        "actor": "Flight Agent (Muqadas Fatima)",
+        "details": {
+            "status": "success",
+            "flights_found": 4
+        }
+    },
+    {
+        "request_id": "16286708-e4d8-476b-9cfc-f5cb6cb7f9b5",
+        "timestamp": "2026-12-14T13:00:17.468122Z",
+        "event_type": "agent_call",
+        "actor": "Hotel Agent",
+        "details": {
+            "action": "hotel_search",
+            "destination": "islamabad"
+        }
+    },
+    {
+        "request_id": "16286708-e4d8-476b-9cfc-f5cb6cb7f9b5",
+        "timestamp": "2026-12-14T13:00:29.025720Z",
+        "event_type": "tool_response",
+        "actor": "Hotel Agent",
+        "details": {
+            "status": "success"
+        }
+    },
+    {
+        "request_id": "16286708-e4d8-476b-9cfc-f5cb6cb7f9b5",
+        "timestamp": "2026-12-14T13:00:29.052173Z",
+        "event_type": "agent_call",
+        "actor": "Weather Agent",
+        "details": {
+            "action": "weather_analysis",
+            "destination": "islamabad"
+        }
+    },
+    {
+        "request_id": "16286708-e4d8-476b-9cfc-f5cb6cb7f9b5",
+        "timestamp": "2026-12-14T13:00:32.608084Z",
+        "event_type": "tool_response",
+        "actor": "Weather Agent",
+        "details": {
+            "status": "success"
+        }
+    },
+    {
+        "request_id": "16286708-e4d8-476b-9cfc-f5cb6cb7f9b5",
+        "timestamp": "2026-12-14T13:00:32.627266Z",
+        "event_type": "agent_call",
+        "actor": "Budget Agent",
+        "details": {
+            "action": "budget_analysis",
+            "currency": "PKR"
+        }
+    },
+    {
+        "request_id": "16286708-e4d8-476b-9cfc-f5cb6cb7f9b5",
+        "timestamp": "2026-12-14T13:00:35.825890Z",
+        "event_type": "tool_response",
+        "actor": "Budget Agent",
+        "details": {
+            "status": "success",
+            "ai_advice": "ok"
+        }
+    },
+    {
+        "request_id": "16286708-e4d8-476b-9cfc-f5cb6cb7f9b5",
+        "timestamp": "2026-12-14T13:00:35.852289Z",
+        "event_type": "agent_call",
+        "actor": "Itinerary Agent",
+        "details": {
+            "action": "itinerary_synthesis",
+            "destination": "islamabad"
+        }
+    },
+    {
+        "request_id": "16286708-e4d8-476b-9cfc-f5cb6cb7f9b5",
+        "timestamp": "2026-12-14T13:00:43.127362Z",
+        "event_type": "tool_response",
+        "actor": "Itinerary Agent",
+        "details": {
+            "status": "success"
+        }
+    },
+    {
+        "request_id": "16286708-e4d8-476b-9cfc-f5cb6cb7f9b5",
+        "timestamp": "2026-12-14T13:00:43.179412Z",
+        "event_type": "output_validation",
+        "actor": "Travel Output Guardrail",
+        "details": {
+            "valid": true,
+            "note": "Validated complete multi-agent travel plan."
+        }
+    },
+    {
+        "request_id": "878efbf4-e3c1-487e-b71d-f2cfa146647b",
+        "timestamp": "2026-12-14T13:19:34.926752Z",
+        "event_type": "user_request",
+        "actor": "nisma@gmail.com",
+        "details": {
+            "action": "login_request"
+        }
+    },
+    {
+        "request_id": "878efbf4-e3c1-487e-b71d-f2cfa146647b",
+        "timestamp": "2026-12-14T13:19:37.591767Z",
+        "event_type": "security_gateway",
+        "actor": "nisma@gmail.com",
+        "details": {
+            "allowed": true,
+            "reason": "Login successful"
+        }
+    },
+    {
+        "request_id": "0318f7d1-476f-466b-bad0-6db6c04e7dd8",
+        "timestamp": "2026-12-14T13:20:05.810374Z",
+        "event_type": "user_request",
+        "actor": "nisma@gmail.com",
+        "details": {
+            "request_id": "0318f7d1-476f-466b-bad0-6db6c04e7dd8",
+            "user": "nisma@gmail.com",
+            "origin": "lahore",
+            "destination": "islamabad",
+            "check_in": "2026-12-20",
+            "check_out": "2026-12-25",
+            "trip_nights": 5,
+            "budget": 500000.0,
+            "currency": "PKR",
+            "preferences": [
+                "balcony"
+            ]
+        }
+    },
+    {
+        "request_id": "0318f7d1-476f-466b-bad0-6db6c04e7dd8",
+        "timestamp": "2026-12-14T13:20:05.829882Z",
+        "event_type": "agent_call",
+        "actor": "Flight Agent (Muqadas Fatima)",
+        "details": {
+            "action": "flight_search",
+            "origin": "lahore",
+            "destination": "islamabad"
+        }
+    },
+    {
+        "request_id": "0318f7d1-476f-466b-bad0-6db6c04e7dd8",
+        "timestamp": "2026-12-14T13:20:07.797268Z",
+        "event_type": "tool_response",
+        "actor": "Flight Agent (Muqadas Fatima)",
+        "details": {
+            "status": "success",
+            "flights_found": 4
+        }
+    },
+    {
+        "request_id": "0318f7d1-476f-466b-bad0-6db6c04e7dd8",
+        "timestamp": "2026-12-14T13:20:07.814611Z",
+        "event_type": "agent_call",
+        "actor": "Hotel Agent",
+        "details": {
+            "action": "hotel_search",
+            "destination": "islamabad"
+        }
+    },
+    {
+        "request_id": "0318f7d1-476f-466b-bad0-6db6c04e7dd8",
+        "timestamp": "2026-12-14T13:20:12.723731Z",
+        "event_type": "tool_response",
+        "actor": "Hotel Agent",
+        "details": {
+            "status": "success"
+        }
+    },
+    {
+        "request_id": "0318f7d1-476f-466b-bad0-6db6c04e7dd8",
+        "timestamp": "2026-12-14T13:20:12.746429Z",
+        "event_type": "agent_call",
+        "actor": "Weather Agent",
+        "details": {
+            "action": "weather_analysis",
+            "destination": "islamabad"
+        }
+    },
+    {
+        "request_id": "0318f7d1-476f-466b-bad0-6db6c04e7dd8",
+        "timestamp": "2026-12-14T13:20:16.184625Z",
+        "event_type": "tool_response",
+        "actor": "Weather Agent",
+        "details": {
+            "status": "success"
+        }
+    },
+    {
+        "request_id": "0318f7d1-476f-466b-bad0-6db6c04e7dd8",
+        "timestamp": "2026-12-14T13:20:16.197492Z",
+        "event_type": "agent_call",
+        "actor": "Budget Agent",
+        "details": {
+            "action": "budget_analysis",
+            "currency": "PKR"
+        }
+    },
+    {
+        "request_id": "0318f7d1-476f-466b-bad0-6db6c04e7dd8",
+        "timestamp": "2026-12-14T13:20:18.457903Z",
+        "event_type": "tool_response",
+        "actor": "Budget Agent",
+        "details": {
+            "status": "success",
+            "ai_advice": "ok"
+        }
+    },
+    {
+        "request_id": "0318f7d1-476f-466b-bad0-6db6c04e7dd8",
+        "timestamp": "2026-12-14T13:20:18.478554Z",
+        "event_type": "agent_call",
+        "actor": "Itinerary Agent",
+        "details": {
+            "action": "itinerary_synthesis",
+            "destination": "islamabad"
+        }
+    },
+    {
+        "request_id": "0318f7d1-476f-466b-bad0-6db6c04e7dd8",
+        "timestamp": "2026-12-14T13:20:25.656835Z",
+        "event_type": "tool_response",
+        "actor": "Itinerary Agent",
+        "details": {
+            "status": "success"
+        }
+    },
+    {
+        "request_id": "0318f7d1-476f-466b-bad0-6db6c04e7dd8",
+        "timestamp": "2026-12-14T13:20:25.680685Z",
+        "event_type": "output_validation",
+        "actor": "Travel Output Guardrail",
+        "details": {
+            "valid": true,
+            "note": "Validated complete multi-agent travel plan."
+        }
+    },
+    {
+        "request_id": "e91a5ef8-194f-4c41-9e83-bbce48eaddb6",
+        "timestamp": "2026-12-14T19:18:42.203694Z",
+        "event_type": "user_request",
+        "actor": "nisma@gmail.com",
+        "details": {
+            "action": "login_request"
+        }
+    },
+    {
+        "request_id": "e91a5ef8-194f-4c41-9e83-bbce48eaddb6",
+        "timestamp": "2026-12-14T19:18:42.228044Z",
+        "event_type": "security_gateway",
+        "actor": "nisma@gmail.com",
+        "details": {
+            "allowed": false,
+            "reason": "Invalid credentials",
+            "failed_attempts": 1
+        }
+    },
+    {
+        "request_id": "e91a5ef8-194f-4c41-9e83-bbce48eaddb6",
+        "timestamp": "2026-12-14T19:19:26.044930Z",
+        "event_type": "user_request",
+        "actor": "nisma@gmail.com",
+        "details": {
+            "action": "login_request"
+        }
+    },
+    {
+        "request_id": "e91a5ef8-194f-4c41-9e83-bbce48eaddb6",
+        "timestamp": "2026-12-14T19:19:26.082486Z",
+        "event_type": "security_gateway",
+        "actor": "nisma@gmail.com",
+        "details": {
+            "allowed": false,
+            "reason": "Invalid credentials",
+            "failed_attempts": 2
+        }
+    },
+    {
+        "request_id": "e91a5ef8-194f-4c41-9e83-bbce48eaddb6",
+        "timestamp": "2026-12-14T19:22:04.914611Z",
+        "event_type": "user_request",
+        "actor": "nisma@gmail.com",
+        "details": {
+            "action": "login_request"
+        }
+    },
+    {
+        "request_id": "e91a5ef8-194f-4c41-9e83-bbce48eaddb6",
+        "timestamp": "2026-12-14T19:22:04.957570Z",
+        "event_type": "security_gateway",
+        "actor": "nisma@gmail.com",
+        "details": {
+            "allowed": true,
+            "reason": "Login successful"
+        }
+    },
+    {
+        "request_id": "e91a5ef8-194f-4c41-9e83-bbce48eaddb6",
+        "timestamp": "2026-12-14T19:23:12.516684Z",
+        "event_type": "user_request",
+        "actor": "nisma@gmail.com",
+        "details": {
+            "action": "login_request"
+        }
+    },
+    {
+        "request_id": "e91a5ef8-194f-4c41-9e83-bbce48eaddb6",
+        "timestamp": "2026-12-14T19:23:12.549007Z",
+        "event_type": "security_gateway",
+        "actor": "nisma@gmail.com",
+        "details": {
+            "allowed": true,
+            "reason": "Login successful"
+        }
+    },
+    {
+        "request_id": "a686f022-c8c1-4c5e-b8c7-1ac8f4114536",
+        "timestamp": "2026-12-14T19:24:05.458750Z",
+        "event_type": "user_request",
+        "actor": "nisma@gmail.com",
+        "details": {
+            "request_id": "a686f022-c8c1-4c5e-b8c7-1ac8f4114536",
+            "user": "nisma@gmail.com",
+            "origin": "Lahore",
+            "destination": "Islamabad",
+            "check_in": "2026-12-22",
+            "check_out": "2026-12-28",
+            "trip_nights": 6,
+            "budget": 50000.0,
+            "currency": "PKR",
+            "preferences": [
+                "Free WiFi",
+                "Breakfast",
+                "AC",
+                "Parking",
+                "Family-friendly",
+                "Room Service",
+                "Swimming Pool",
+                "Gym"
+            ]
+        }
+    },
+    {
+        "request_id": "a686f022-c8c1-4c5e-b8c7-1ac8f4114536",
+        "timestamp": "2026-12-14T19:24:05.498709Z",
+        "event_type": "agent_call",
+        "actor": "Flight Agent (Muqadas Fatima)",
+        "details": {
+            "action": "flight_search",
+            "origin": "Lahore",
+            "destination": "Islamabad"
+        }
+    },
+    {
+        "request_id": "a686f022-c8c1-4c5e-b8c7-1ac8f4114536",
+        "timestamp": "2026-12-14T19:24:09.177800Z",
+        "event_type": "tool_response",
+        "actor": "Flight Agent (Muqadas Fatima)",
+        "details": {
+            "status": "success",
+            "flights_found": 4
+        }
+    },
+    {
+        "request_id": "a686f022-c8c1-4c5e-b8c7-1ac8f4114536",
+        "timestamp": "2026-12-14T19:24:09.201103Z",
+        "event_type": "agent_call",
+        "actor": "Hotel Agent",
+        "details": {
+            "action": "hotel_search",
+            "destination": "Islamabad"
+        }
+    },
+    {
+        "request_id": "a686f022-c8c1-4c5e-b8c7-1ac8f4114536",
+        "timestamp": "2026-12-14T19:24:21.864019Z",
+        "event_type": "tool_response",
+        "actor": "Hotel Agent",
+        "details": {
+            "status": "success"
+        }
+    },
+    {
+        "request_id": "a686f022-c8c1-4c5e-b8c7-1ac8f4114536",
+        "timestamp": "2026-12-14T19:24:21.908943Z",
+        "event_type": "agent_call",
+        "actor": "Weather Agent",
+        "details": {
+            "action": "weather_analysis",
+            "destination": "Islamabad"
+        }
+    },
+    {
+        "request_id": "a686f022-c8c1-4c5e-b8c7-1ac8f4114536",
+        "timestamp": "2026-12-14T19:24:26.749488Z",
+        "event_type": "tool_response",
+        "actor": "Weather Agent",
+        "details": {
+            "status": "success"
+        }
+    },
+    {
+        "request_id": "a686f022-c8c1-4c5e-b8c7-1ac8f4114536",
+        "timestamp": "2026-12-14T19:24:26.779011Z",
+        "event_type": "agent_call",
+        "actor": "Budget Agent",
+        "details": {
+            "action": "budget_analysis",
+            "currency": "PKR"
+        }
+    },
+    {
+        "request_id": "a686f022-c8c1-4c5e-b8c7-1ac8f4114536",
+        "timestamp": "2026-12-14T19:24:29.146027Z",
+        "event_type": "tool_response",
+        "actor": "Budget Agent",
+        "details": {
+            "status": "success",
+            "ai_advice": "ok"
+        }
+    },
+    {
+        "request_id": "a686f022-c8c1-4c5e-b8c7-1ac8f4114536",
+        "timestamp": "2026-12-14T19:24:29.179605Z",
+        "event_type": "agent_call",
+        "actor": "Itinerary Agent",
+        "details": {
+            "action": "itinerary_synthesis",
+            "destination": "Islamabad"
+        }
+    },
+    {
+        "request_id": "a686f022-c8c1-4c5e-b8c7-1ac8f4114536",
+        "timestamp": "2026-12-14T19:24:36.604077Z",
+        "event_type": "tool_response",
+        "actor": "Itinerary Agent",
+        "details": {
+            "status": "success"
+        }
+    },
+    {
+        "request_id": "a686f022-c8c1-4c5e-b8c7-1ac8f4114536",
+        "timestamp": "2026-12-14T19:24:36.639304Z",
+        "event_type": "output_validation",
+        "actor": "Travel Output Guardrail",
+        "details": {
+            "valid": true,
+            "note": "Validated complete multi-agent travel plan."
+        }
+    }
+]

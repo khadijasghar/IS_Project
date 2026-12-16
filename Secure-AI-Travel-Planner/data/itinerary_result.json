@@ -1,0 +1,178 @@
+{
+    "agent": "Itinerary Agent",
+    "destination": "Islamabad",
+    "check_in": "2026-12-22",
+    "check_out": "2026-12-28",
+    "trip_duration_days": 7,
+    "trip_nights": 6,
+    "trip_overview": "7-day / 6-night planning draft for Islamabad. Flight and hotel details must be confirmed before booking.",
+    "flight_information": {
+        "status": "success",
+        "error": "Not available",
+        "origin_iata": "LHE",
+        "destination_iata": "ISB",
+        "total_flights_found": 4,
+        "sample_flights": [
+            {
+                "airline": "Fly Jinnah",
+                "flight_number": "9P751",
+                "route": "LHE -> ISB",
+                "scheduled_departure": "2026-12-14T15:40:00+00:00",
+                "scheduled_arrival": "2026-12-14T16:25:00+00:00",
+                "flight_status": "active"
+            },
+            {
+                "airline": "Fly Jinnah",
+                "flight_number": "9P735",
+                "route": "LHE -> ISB",
+                "scheduled_departure": "2026-12-14T07:10:00+00:00",
+                "scheduled_arrival": "2026-12-14T07:55:00+00:00",
+                "flight_status": "active"
+            },
+            {
+                "airline": "Fly Jinnah",
+                "flight_number": "9P751",
+                "route": "LHE -> ISB",
+                "scheduled_departure": "2026-12-13T15:40:00+00:00",
+                "scheduled_arrival": "2026-12-13T16:25:00+00:00",
+                "flight_status": "scheduled"
+            }
+        ],
+        "fare_estimate": 135000.0,
+        "currency": "PKR",
+        "price_verified": "No",
+        "availability_verified": "No"
+    },
+    "accommodation": {
+        "hotel_name": "Islamabad Hotel is our distinctive guest recognition program",
+        "location": "Islamabad",
+        "matched_amenities": [
+            "Breakfast"
+        ],
+        "price_verified": "No",
+        "availability_verified": "No",
+        "nightly_rate": 45000.0,
+        "nights": 6,
+        "estimated_stay_cost": 270000.0,
+        "price_period_assumed": "Yes",
+        "currency": "PKR",
+        "cost_verification": "indicative",
+        "source": "https://islamabadhotel.com.pk",
+        "selection_basis": "cheapest available estimate from Budget Agent; price and availability are NOT verified - treat as a candidate only"
+    },
+    "weather_summary": "[Weather Agent] Islamabad: Current conditions in Islamabad are a clear sky with a chilly 8 °C (feels like 7 °C), high humidity (76 %) and light wind (2.3 m/s). Pack warm layers—such as a insulated jacket, sweater, and scarf—and comfortable shoes for the cool, dry days.",
+    "budget_summary": {
+        "status": "OVER_BUDGET",
+        "verdict_confidence": "estimated",
+        "budget_warning": "Estimated costs exceed the user's budget (based on indicative prices that are not yet confirmed).",
+        "currency": "PKR",
+        "user_budget": 50000.0,
+        "flight_cost": 135000.0,
+        "flight_cost_verified": "No",
+        "hotel_cost": 270000.0,
+        "hotel_cost_verified": "No",
+        "estimated_known_total": 413000.0,
+        "remaining_budget_after_known_costs": -363000.0,
+        "missing_costs": [],
+        "planning_notes": [
+            "Selected hotel's room availability is not confirmed.",
+            "Some prices are indicative estimates, not confirmed bookings.",
+            "The selected hotel's reported price period was unspecified; it was treated as a nightly rate, so the 6-night stay is estimated at 270,000 PKR in total."
+        ],
+        "overall_affordability_confirmed": "No",
+        "advice_summary": "Your planned 6-night trip exceeds your 50,000 PKR budget. Estimated costs are 135,000 PKR for flight, 270,000 PKR for hotel, and 8,000 PKR for meals and transport, totaling 413,000 PKR. The budget status is OVER_BUDGET and the figures are indicative estimates."
+    },
+    "preferences": [
+        "Free WiFi",
+        "Breakfast",
+        "AC",
+        "Parking",
+        "Family-friendly",
+        "Room Service",
+        "Swimming Pool",
+        "Gym"
+    ],
+    "daily_schedule": [
+        {
+            "day": 1,
+            "date": "2026-12-22",
+            "theme": "Arrival and settling in",
+            "morning": "Travel to the destination. Arrival time depends on confirmed flight details.",
+            "afternoon": "Check in to Islamabad Hotel is our distinctive guest recognition program if available, rest, and get oriented nearby.",
+            "evening": "Easy local dinner close to the accommodation.",
+            "weather_consideration": "[Weather Agent] Islamabad: Current conditions in Islamabad are a clear sky with a chilly 8 °C (feels like 7 °C), high humidity (76 %) and light wind (2.3 m/s). Pack warm layers—such as a insulated jacket, sweater, and scarf—and comfortable shoes for the cool, dry days.",
+            "accommodation": "Islamabad Hotel is our distinctive guest recognition program"
+        },
+        {
+            "day": 2,
+            "date": "2026-12-23",
+            "theme": "Settle in and get oriented",
+            "morning": "Pick one or two well-known sights in Islamabad; check opening hours locally before going.",
+            "afternoon": "Lunch, then a flexible activity or rest, depending on the weather.",
+            "evening": "Dinner at a local restaurant and an early night.",
+            "weather_consideration": "[Weather Agent] Islamabad: Current conditions in Islamabad are a clear sky with a chilly 8 °C (feels like 7 °C), high humidity (76 %) and light wind (2.3 m/s). Pack warm layers—such as a insulated jacket, sweater, and scarf—and comfortable shoes for the cool, dry days.",
+            "accommodation": "Islamabad Hotel is our distinctive guest recognition program"
+        },
+        {
+            "day": 3,
+            "date": "2026-12-24",
+            "theme": "Local sights and food",
+            "morning": "Pick one or two well-known sights in Islamabad; check opening hours locally before going.",
+            "afternoon": "Lunch, then a flexible activity or rest, depending on the weather.",
+            "evening": "Dinner at a local restaurant and an early night.",
+            "weather_consideration": "[Weather Agent] Islamabad: Current conditions in Islamabad are a clear sky with a chilly 8 °C (feels like 7 °C), high humidity (76 %) and light wind (2.3 m/s). Pack warm layers—such as a insulated jacket, sweater, and scarf—and comfortable shoes for the cool, dry days.",
+            "accommodation": "Islamabad Hotel is our distinctive guest recognition program"
+        },
+        {
+            "day": 4,
+            "date": "2026-12-25",
+            "theme": "Culture and landmarks",
+            "morning": "Pick one or two well-known sights in Islamabad; check opening hours locally before going.",
+            "afternoon": "Lunch, then a flexible activity or rest, depending on the weather.",
+            "evening": "Dinner at a local restaurant and an early night.",
+            "weather_consideration": "[Weather Agent] Islamabad: Current conditions in Islamabad are a clear sky with a chilly 8 °C (feels like 7 °C), high humidity (76 %) and light wind (2.3 m/s). Pack warm layers—such as a insulated jacket, sweater, and scarf—and comfortable shoes for the cool, dry days.",
+            "accommodation": "Islamabad Hotel is our distinctive guest recognition program"
+        },
+        {
+            "day": 5,
+            "date": "2026-12-26",
+            "theme": "Relaxed or flexible day",
+            "morning": "Pick one or two well-known sights in Islamabad; check opening hours locally before going.",
+            "afternoon": "Lunch, then a flexible activity or rest, depending on the weather.",
+            "evening": "Dinner at a local restaurant and an early night.",
+            "weather_consideration": "[Weather Agent] Islamabad: Current conditions in Islamabad are a clear sky with a chilly 8 °C (feels like 7 °C), high humidity (76 %) and light wind (2.3 m/s). Pack warm layers—such as a insulated jacket, sweater, and scarf—and comfortable shoes for the cool, dry days.",
+            "accommodation": "Islamabad Hotel is our distinctive guest recognition program"
+        },
+        {
+            "day": 6,
+            "date": "2026-12-27",
+            "theme": "Settle in and get oriented",
+            "morning": "Pick one or two well-known sights in Islamabad; check opening hours locally before going.",
+            "afternoon": "Lunch, then a flexible activity or rest, depending on the weather.",
+            "evening": "Dinner at a local restaurant and an early night.",
+            "weather_consideration": "[Weather Agent] Islamabad: Current conditions in Islamabad are a clear sky with a chilly 8 °C (feels like 7 °C), high humidity (76 %) and light wind (2.3 m/s). Pack warm layers—such as a insulated jacket, sweater, and scarf—and comfortable shoes for the cool, dry days.",
+            "accommodation": "Islamabad Hotel is our distinctive guest recognition program"
+        },
+        {
+            "day": 7,
+            "date": "2026-12-28",
+            "theme": "Departure",
+            "morning": "Pack, check out and head to the airport. Departure time depends on confirmed flight details.",
+            "afternoon": "Return journey.",
+            "evening": "Arrive home and unpack.",
+            "weather_consideration": "[Weather Agent] Islamabad: Current conditions in Islamabad are a clear sky with a chilly 8 °C (feels like 7 °C), high humidity (76 %) and light wind (2.3 m/s). Pack warm layers—such as a insulated jacket, sweater, and scarf—and comfortable shoes for the cool, dry days.",
+            "accommodation": "Islamabad Hotel is our distinctive guest recognition program"
+        }
+    ],
+    "packing_tips": [],
+    "budget_notes": [],
+    "schedule_generation": "fallback_schedule (invalid_json)",
+    "limitations": [
+        "This is a planning draft, not a booking confirmation.",
+        "Flight and hotel availability must be verified with the provider.",
+        "No missing price, flight time, weather measurement, or reservation is invented.",
+        "Weather figures describe current conditions reported by the Weather Agent, not a daily forecast for the travel dates.",
+        "Check opening hours and prices locally before visiting any attraction.",
+        "AI text is advisory; dates, accommodation and budget status come from deterministic code."
+    ]
+}

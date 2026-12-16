@@ -1,0 +1,24 @@
+{
+    "agent": "Report Agent",
+    "author": "Muqadas Fatima (BSCS51F24R033)",
+    "report_id": "RPT-e91a5ef8-194f-4c41-9e83-bbce48eaddb6",
+    "generated_at_utc": "2026-12-14T19:26:21.963766+00:00",
+    "request_id": "e91a5ef8-194f-4c41-9e83-bbce48eaddb6",
+    "overall_security_status": "NORMAL - No security threats detected.",
+    "total_events_analyzed": 0,
+    "total_incidents_reported": 0,
+    "severity_breakdown": {
+        "Low": 0,
+        "Medium": 0,
+        "High": 0,
+        "Critical": 0
+    },
+    "incident_reports": [],
+    "cia_security_controls": {
+        "confidentiality": "PII email masking enabled; local-only log processing.",
+        "integrity": "SHA-256 cryptographic digest attached for tamper detection.",
+        "availability": "Report-only governance prevents autonomous denial-of-service."
+    },
+    "governance_notice": "Report-only mode active: preventive blocking is enforced strictly by the Security Gateway. This report provides evidence-backed recommendations for review.",
+    "report_integrity_hash_sha256": "2db3bd812192f2f94dc871d78c9bc60f73258d99b2afad39c8fdb50753717275"
+}

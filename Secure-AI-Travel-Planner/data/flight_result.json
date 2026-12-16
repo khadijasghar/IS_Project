@@ -1,0 +1,112 @@
+{
+    "agent": "Flight Agent (Muqadas Fatima)",
+    "status": "success",
+    "origin_iata": "LHE",
+    "destination_iata": "ISB",
+    "departure_date": "2026-12-22",
+    "return_date": "2026-12-28",
+    "total_flights_found": 4,
+    "flights": [
+        {
+            "airline": "Fly Jinnah",
+            "flight_number": "9P751",
+            "route": "LHE -> ISB",
+            "departure": {
+                "airport": "Alama Iqbal International",
+                "iata": "LHE",
+                "scheduled_time": "2026-12-14T15:40:00+00:00"
+            },
+            "arrival": {
+                "airport": "Islamabad International",
+                "iata": "ISB",
+                "scheduled_time": "2026-12-14T16:25:00+00:00"
+            },
+            "requested_travel_date": "2026-12-22",
+            "flight_status": "active",
+            "fare_estimate": "Not available",
+            "currency": "Not available",
+            "price_verified": "No",
+            "availability_verified": "No",
+            "source": "AviationStack API"
+        },
+        {
+            "airline": "Fly Jinnah",
+            "flight_number": "9P735",
+            "route": "LHE -> ISB",
+            "departure": {
+                "airport": "Alama Iqbal International",
+                "iata": "LHE",
+                "scheduled_time": "2026-12-14T07:10:00+00:00"
+            },
+            "arrival": {
+                "airport": "Islamabad International",
+                "iata": "ISB",
+                "scheduled_time": "2026-12-14T07:55:00+00:00"
+            },
+            "requested_travel_date": "2026-12-22",
+            "flight_status": "active",
+            "fare_estimate": "Not available",
+            "currency": "Not available",
+            "price_verified": "No",
+            "availability_verified": "No",
+            "source": "AviationStack API"
+        },
+        {
+            "airline": "Fly Jinnah",
+            "flight_number": "9P751",
+            "route": "LHE -> ISB",
+            "departure": {
+                "airport": "Alama Iqbal International",
+                "iata": "LHE",
+                "scheduled_time": "2026-12-13T15:40:00+00:00"
+            },
+            "arrival": {
+                "airport": "Islamabad International",
+                "iata": "ISB",
+                "scheduled_time": "2026-12-13T16:25:00+00:00"
+            },
+            "requested_travel_date": "2026-12-22",
+            "flight_status": "scheduled",
+            "fare_estimate": "Not available",
+            "currency": "Not available",
+            "price_verified": "No",
+            "availability_verified": "No",
+            "source": "AviationStack API"
+        },
+        {
+            "airline": "Fly Jinnah",
+            "flight_number": "9P735",
+            "route": "LHE -> ISB",
+            "departure": {
+                "airport": "Alama Iqbal International",
+                "iata": "LHE",
+                "scheduled_time": "2026-12-13T07:10:00+00:00"
+            },
+            "arrival": {
+                "airport": "Islamabad International",
+                "iata": "ISB",
+                "scheduled_time": "2026-12-13T07:55:00+00:00"
+            },
+            "requested_travel_date": "2026-12-22",
+            "flight_status": "active",
+            "fare_estimate": "Not available",
+            "currency": "Not available",
+            "price_verified": "No",
+            "availability_verified": "No",
+            "source": "AviationStack API"
+        }
+    ],
+    "fare_estimate": 135000.0,
+    "currency": "PKR",
+    "fare_source_url": "https://umrah.org.pk/umrah-flight-ticket-price",
+    "price_verified": "No",
+    "availability_verified": "No",
+    "limitations": [
+        "AviationStack provides airline, route, schedule, and status data only.",
+        "Indicative ticket fares from public web sources are labeled price_verified=False until confirmed with an airline.",
+        "All external API and web strings are sanitized before passing to downstream agents.",
+        "Indicative fare extracted from public web snippet (https://umrah.org.pk/umrah-flight-ticket-price).",
+        "Mapped city 'Lahore' to airport IATA 'LHE'.",
+        "Mapped city 'Islamabad' to airport IATA 'ISB'."
+    ]
+}
