@@ -262,10 +262,6 @@ To run the backend workflow directly, inspect the command-line entry point in `m
 - Security detection is based on implemented rules and available logs; it should be treated as a project demonstration, not a replacement for a production security monitoring platform.
 - Before deployment, replace demonstration authentication settings, configure secure secret management, use a production WSGI server, and review session/security configuration.
 
-## Project Working Report
-
-The accompanying [`PROJECT_WORKING_REPORT.md`](PROJECT_WORKING_REPORT.md) documents the system's detailed phases, agent-by-agent workflow, security controls, generated outputs, and expected demo behavior.
-
 ## Academic Project
 
 Developed as a Secure Multi-Agent AI Travel Planner project for the Department of Computer Science, University of Sargodha.
